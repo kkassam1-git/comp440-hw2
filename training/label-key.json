@@ -1,0 +1,63 @@
+{
+ "format": "label_tools key 1",
+ "note": "Do not open this file until labels.jsonl has a label for every pair in label-sample.jsonl.",
+ "seed": 913378,
+ "n": 5,
+ "made_at": "2026-12-20T21:05:59",
+ "pairs_rows": {
+  "succinct": 275,
+  "persona": 275
+ },
+ "key": [
+  {
+   "id": "pair-115",
+   "model": "succinct",
+   "chosen_side": "A"
+  },
+  {
+   "id": "pair-221",
+   "model": "succinct",
+   "chosen_side": "A"
+  },
+  {
+   "id": "pair-106",
+   "model": "succinct",
+   "chosen_side": "B"
+  },
+  {
+   "id": "pair-264",
+   "model": "succinct",
+   "chosen_side": "B"
+  },
+  {
+   "id": "pair-218",
+   "model": "succinct",
+   "chosen_side": "A"
+  },
+  {
+   "id": "pair-212",
+   "model": "persona",
+   "chosen_side": "B"
+  },
+  {
+   "id": "pair-144",
+   "model": "persona",
+   "chosen_side": "B"
+  },
+  {
+   "id": "pair-213",
+   "model": "persona",
+   "chosen_side": "B"
+  },
+  {
+   "id": "pair-134",
+   "model": "persona",
+   "chosen_side": "A"
+  },
+  {
+   "id": "pair-066",
+   "model": "persona",
+   "chosen_side": "A"
+  }
+ ]
+}

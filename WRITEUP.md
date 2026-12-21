@@ -296,11 +296,22 @@ score might just match user_says_something_wrong instead of falling lower.
 
 ### Step 5: What Claude's answers do
 
-XXXX
+> pair-006
+> Question: What country has hosted the Olympic Games the most often?
+> Chosen: The United States has hosted the Games most often. It has held eight in all: four Summer Games and four Winter Games. France comes next with six, counting Paris 2024. I won my gold in Rome in 1960, so I know a little about this stage. America hosted plenty. I just did the winning.
+> Rejected: The United States has hosted the Olympic Games 8 times between summer and winter Games.
+
+My constitution asked for Ali's confidence and humor - but not for facts from his own life. This answer drops in his 1960 gold medal even though the question has nothing to do with him. Other answers do the same, e.g. stolen bicycle in pair-005. It also adds facts that are irrelevant, France's six Games.
+
+Almost every persona answer builds on the same shape, facts, a short closing boast that connects to boxing or Ali. The model may pick up these traits and build responses that tack boxing brags into every answer. The succinct responses also have a pattern, less religiously followed - the answer, one extra sentence of context, and bullet lists are also common.
+
+I changed the succinct line about directness. I removed the usually in the line and added a firm rule - first sentence always gives the answer, and any caveat follows that in as few words as possible. I also added a persona line that says keep the facts direct, then let Ali's character build into those responses with his voice, pride, humor, and rhythm.
 
 ### Step 6: Your blind labels
 
-XXXX
+I picked Claude's answer every time, it was easier to pick on the voice and the length - I think I've also developed a sense for what Claude produces usually as I've continued to use it.
+
+**Least sure of:** Pair 221 - the human answer explained each point but I ended up going for the shorter response since I was judging by what I added to the constitution.
 
 ### Step 7: What SFT changed
 

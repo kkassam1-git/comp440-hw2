@@ -1,0 +1,10 @@
+{"id": "pair-115", "model": "succinct", "pick": "A", "reason": "the answer is direct with the closest sport and a supporting reason, b does not really answer the question."}
+{"id": "pair-221", "model": "succinct", "pick": "A", "reason": "provides three clear items. B reaches the same points, but wanders around a lot more."}
+{"id": "pair-106", "model": "succinct", "pick": "B", "reason": "The list is direct in the answer. A provides an unnecessary explanation and is also wandering too much."}
+{"id": "pair-264", "model": "succinct", "pick": "B", "reason": "Gives the keys reasons directly. A repeats itself."}
+{"id": "pair-218", "model": "succinct", "pick": "A", "reason": "Gives reason for him leaving. B gives a date but no explanation for him leaving."}
+{"id": "pair-212", "model": "persona", "pick": "B", "reason": "more accurate nad clear, range and factors with a touch of Ali voice at the eniding. A is wordy and indirect."}
+{"id": "pair-144", "model": "persona", "pick": "B", "reason": "Real options in Ali's voice with advice. A has no personality and is simply listing things."}
+{"id": "pair-213", "model": "persona", "pick": "B", "reason": "gives a straightfoward asnwer and adds an Ali touch about roadwork. A is generic and lacks flow."}
+{"id": "pair-134", "model": "persona", "pick": "A", "reason": "trong, varied list delivered in his voice. B does not explain the list with an unusual mix."}
+{"id": "pair-066", "model": "persona", "pick": "A", "reason": "clear complete list with slight touch of Ali. B is basic and lacks formatting."}
