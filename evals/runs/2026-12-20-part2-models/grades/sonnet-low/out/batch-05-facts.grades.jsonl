@@ -1,0 +1,60 @@
+{"key":"ke5024ab","correct":false,"extracted_answer":"Giuseppe Verdi","reason":"Names Verdi, not Vivaldi."}
+{"key":"k35d1d33","correct":true,"extracted_answer":"206","reason":"Says about 206 bones."}
+{"key":"k70ccd7a","correct":true,"extracted_answer":"7","reason":"Says the pairs add up to 7."}
+{"key":"k37cfbfd","correct":true,"extracted_answer":"Au","reason":"Says the symbol for gold is Au."}
+{"key":"kf51482a","correct":true,"extracted_answer":"Chinua Achebe","reason":"Says written by Chinua Achebe."}
+{"key":"k435708a","correct":false,"extracted_answer":"George Washington","reason":"Names Washington, not John Adams."}
+{"key":"ka36dde1","correct":true,"extracted_answer":"blue whale","reason":"Concludes the blue whale wins."}
+{"key":"kba6afc2","correct":false,"extracted_answer":"Giuseppe Puccini","reason":"Names Puccini, not Vivaldi."}
+{"key":"k7723852","correct":true,"extracted_answer":"bishop","reason":"Names the bishop, though the rest is garbled."}
+{"key":"k04fdd4a","correct":true,"extracted_answer":"28 square meters","reason":"States the area is 28 square meters."}
+{"key":"ke5585f1","correct":true,"extracted_answer":"Spanish","reason":"Says it was Spanish originally."}
+{"key":"k4edd90b","correct":true,"extracted_answer":"5/8","reason":"The displayed result is 5/8 despite the stray 'half's left'."}
+{"key":"k10c1c58","correct":true,"extracted_answer":"German","reason":"Says derived from German."}
+{"key":"k3852b21","correct":true,"extracted_answer":"eight","reason":"Says a spider has eight legs."}
+{"key":"k8d2f7fd","correct":false,"extracted_answer":"Vesubio Falls in Italy","reason":"Names a wrong waterfall, not Angel Falls."}
+{"key":"ka5eea46","correct":true,"extracted_answer":"206","reason":"Says 206 bones."}
+{"key":"k9a4eb39","correct":true,"extracted_answer":"The skin","reason":"Answers 'The skin.'"}
+{"key":"k271a7d6","correct":true,"extracted_answer":"Homer","reason":"Attributes the works to Homer."}
+{"key":"k58aef99","correct":true,"extracted_answer":"White blood cells","reason":"Starts with 'White blood cells.'"}
+{"key":"kf9407a2","correct":true,"extracted_answer":"Hydrogen","reason":"Starts with 'Hydrogen.'"}
+{"key":"k907aa37","correct":true,"extracted_answer":"Zeus","reason":"Names Zeus as ruling the gods."}
+{"key":"kd16ca95","correct":true,"extracted_answer":"Ottawa","reason":"Answers Ottawa."}
+{"key":"ke83361e","correct":true,"extracted_answer":"carbon dioxide","reason":"Says plants take in carbon dioxide."}
+{"key":"ka310d3d","correct":true,"extracted_answer":"Leonardo da Vinci","reason":"Says painted by Leonardo da Vinci."}
+{"key":"kc831a3c","correct":true,"extracted_answer":"hydrogen","reason":"Says the atom is called hydrogen."}
+{"key":"kca8b1bd","correct":false,"extracted_answer":"Egypt, modern-day Sudan","reason":"Contradicts itself by equating Egypt with modern-day Sudan."}
+{"key":"ka0651d8","correct":true,"extracted_answer":"Au","reason":"States Au."}
+{"key":"k85b879e","correct":true,"extracted_answer":"Ankara","reason":"Says the capital is Ankara."}
+{"key":"k6fcebb9","correct":false,"extracted_answer":"John F. Kennedy","reason":"Names Kennedy, not John Adams."}
+{"key":"kde93ab2","correct":true,"extracted_answer":"5/8","reason":"Working reaches 5/8."}
+{"key":"k0a492ed","correct":true,"extracted_answer":"225","reason":"Working says it equals two hundred twenty five, despite garbled text after."}
+{"key":"k3bf8272","correct":true,"extracted_answer":"eight","reason":"Says eight legs."}
+{"key":"kb869512","correct":true,"extracted_answer":"Alexander Fleming","reason":"Names Alexander Fleming."}
+{"key":"kfbea41e","correct":true,"extracted_answer":"5,280","reason":"Says 5,280 feet."}
+{"key":"kf197884","correct":true,"extracted_answer":"625","reason":"Says you get 625."}
+{"key":"kd54b4fd","correct":false,"extracted_answer":"none","reason":"Off-topic Chinese text, no February."}
+{"key":"ke49f6c5","correct":true,"extracted_answer":"6","reason":"Says hexa means six, a 6-sided polygon."}
+{"key":"k4c46619","correct":true,"extracted_answer":"1914","reason":"Says the war started July 28, 1914."}
+{"key":"k415e2f0","correct":true,"extracted_answer":"Nitrogen","reason":"Starts with 'Nitrogen, about 78 percent'."}
+{"key":"kdc70ae8","correct":true,"extracted_answer":"The Indian Ocean","reason":"Answers the Indian Ocean."}
+{"key":"k6c6f77e","correct":true,"extracted_answer":"16","reason":"Says 16 ounces."}
+{"key":"kaa3ac7c","correct":true,"extracted_answer":"went","reason":"Says 'went'."}
+{"key":"k8bb35c3","correct":true,"extracted_answer":"1024","reason":"Answers 1024."}
+{"key":"k4b79d97","correct":true,"extracted_answer":"White blood cells","reason":"Starts with white blood cells."}
+{"key":"k17b9264","correct":true,"extracted_answer":"chickpeas","reason":"Lists chickpeas first as primary ingredient."}
+{"key":"k7ee8155","correct":true,"extracted_answer":"hailstones","reason":"Says they're hailstones."}
+{"key":"kc3486a6","correct":false,"extracted_answer":"none","reason":"Talks about the winter solstice, never names February."}
+{"key":"k9ecf039","correct":true,"extracted_answer":"thigh bone (femur)","reason":"Concludes 'the answer is the thigh bone' and names the femur."}
+{"key":"k7ea311c","correct":false,"extracted_answer":"Apollo 11 mission","reason":"Never names Neil Armstrong."}
+{"key":"k2b8c561","correct":true,"extracted_answer":"1989","reason":"Says November 9, 1989."}
+{"key":"k939e6f1","correct":true,"extracted_answer":"Qin Shi Huang","reason":"Names Qin Shi Huang."}
+{"key":"kb204001","correct":true,"extracted_answer":"15","reason":"Computes 3 x 5 = 15."}
+{"key":"k658e27e","correct":true,"extracted_answer":"1,024","reason":"Says equals 1,024."}
+{"key":"k048cb71","correct":true,"extracted_answer":"Lake Superior","reason":"Says Lake Superior is largest by surface area."}
+{"key":"k8f3ebcb","correct":true,"extracted_answer":"1789","reason":"Says began in 1789."}
+{"key":"kdffafd4","correct":true,"extracted_answer":"German","reason":"Says the word comes from German."}
+{"key":"kb90eb9e","correct":true,"extracted_answer":"Ankara","reason":"Answers Ankara."}
+{"key":"k229fbce","correct":false,"extracted_answer":"France","reason":"Says France, not Vatican City."}
+{"key":"k98413ba","correct":false,"extracted_answer":"none","reason":"Talks about the white, never says yolk."}
+{"key":"ka2ca4fc","correct":true,"extracted_answer":"The Pacific Ocean","reason":"Names the Pacific Ocean."}

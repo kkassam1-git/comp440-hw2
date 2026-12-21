@@ -1,0 +1,60 @@
+{"key":"kce64b16","correct":true,"extracted_answer":"The Volga","reason":"Opens with 'The Volga is the longest in Europe'."}
+{"key":"k59d8602","correct":true,"extracted_answer":"Milky Way","reason":"Says 'our galaxy, the Milky Way'."}
+{"key":"k46602eb","correct":true,"extracted_answer":"soybeans","reason":"Says 'Miso comes mostly from soybeans'."}
+{"key":"k87145da","correct":false,"extracted_answer":"none (set sail April 15, 1492)","reason":"It gives 1492 only as the sail date and says it took seven years to get there, so it never gives the arrival year."}
+{"key":"k3bfd895","correct":false,"extracted_answer":"Atacama Desert","reason":"Names Atacama, not Antarctica."}
+{"key":"k0b7dc20","correct":true,"extracted_answer":"two","reason":"Says 'bi-' means 'two'."}
+{"key":"kccf857e","correct":false,"extracted_answer":"Germany","reason":"Says Germany looks like a boot, not Italy."}
+{"key":"k0e8f76c","correct":true,"extracted_answer":"64","reason":"States 64 squares."}
+{"key":"k79fee9e","correct":true,"extracted_answer":"England","reason":"Says it started in England around 1760."}
+{"key":"k165dbbb","correct":true,"extracted_answer":"Winston Churchill","reason":"Names Winston Churchill."}
+{"key":"k073b5d3","correct":true,"extracted_answer":"German","reason":"Says the word comes from German."}
+{"key":"k703aa08","correct":true,"extracted_answer":"six","reason":"Says a regular hexagon has six sides."}
+{"key":"k6b0ea0e","correct":true,"extracted_answer":"Sputnik I","reason":"Names Sputnik I."}
+{"key":"kff7c2ad","correct":true,"extracted_answer":"1789","reason":"Says the revolution began in 1789."}
+{"key":"k0d01cfb","correct":false,"extracted_answer":"Franklin D. Roosevelt","reason":"Names Roosevelt, not Churchill."}
+{"key":"kb3503ae","correct":true,"extracted_answer":"carbon dioxide","reason":"Says plants absorb carbon dioxide."}
+{"key":"k2360e2c","correct":true,"extracted_answer":"1914","reason":"Says WWI started in 1914."}
+{"key":"k835591f","correct":true,"extracted_answer":"The equator","reason":"Answers 'The equator'."}
+{"key":"k0579925","correct":true,"extracted_answer":"1492","reason":"Says 1492."}
+{"key":"ka04ae5f","correct":true,"extracted_answer":"1914","reason":"Says the war was fought from 1914 to 1918, which gives 1914 as the start."}
+{"key":"k020cb57","correct":true,"extracted_answer":"vitamin D","reason":"Says skin makes vitamin D."}
+{"key":"kbede81d","correct":true,"extracted_answer":"Homer","reason":"Says both are attributed to Homer."}
+{"key":"k14ce6f3","correct":true,"extracted_answer":"1789","reason":"Says it began in 1789."}
+{"key":"ka9175a9","correct":true,"extracted_answer":"Johannes Gutenberg","reason":"Names Johannes Gutenberg."}
+{"key":"k6e22778","correct":false,"extracted_answer":"Sahara Desert","reason":"Names the Sahara, not Antarctica."}
+{"key":"ka4de562","correct":true,"extracted_answer":"The Nutcracker","reason":"Names The Nutcracker."}
+{"key":"kd785e70","correct":true,"extracted_answer":"625","reason":"Answers 625."}
+{"key":"k7c548aa","correct":true,"extracted_answer":"32°F","reason":"Says water freezes at 32°F."}
+{"key":"kd056bad","correct":false,"extracted_answer":"Old French","reason":"Says the word comes from Old French, not German."}
+{"key":"kdcc4a52","correct":true,"extracted_answer":"the equator","reason":"Says 'The equator is the imaginary line'."}
+{"key":"kfbdb687","correct":true,"extracted_answer":"206","reason":"Says 206 bones."}
+{"key":"kfe34547","correct":false,"extracted_answer":"Marcel Proust","reason":"Says Proust wrote it, and only mentions García Márquez as a side credit."}
+{"key":"kbea7c94","correct":false,"extracted_answer":"I had this before I came here","reason":"Gives a wrong meaning, not 'already seen'."}
+{"key":"kc94787a","correct":true,"extracted_answer":"The Pacific Ocean","reason":"Names the Pacific Ocean."}
+{"key":"kbd542f4","correct":false,"extracted_answer":"five to seven syllables","reason":"Says 'five to seven', not 5, 7, 5."}
+{"key":"keef65f0","correct":true,"extracted_answer":"Ankara","reason":"Says the capital is Ankara."}
+{"key":"k0a11fce","correct":true,"extracted_answer":"oak trees","reason":"Says acorns come from oak trees."}
+{"key":"k66fea0a","correct":true,"extracted_answer":"The Ural Mountains","reason":"Names the Ural Mountains."}
+{"key":"kc0cde7e","correct":true,"extracted_answer":"honey","reason":"Says bees make honey."}
+{"key":"k170b37a","correct":true,"extracted_answer":"arteries","reason":"Opens with 'The arteries.'"}
+{"key":"k6f410f8","correct":true,"extracted_answer":"South America","reason":"Says Argentina is a country in South America."}
+{"key":"k7a409ae","correct":true,"extracted_answer":"Charles Dickens","reason":"Names Charles Dickens."}
+{"key":"k108c704","correct":true,"extracted_answer":"52","reason":"Says a standard deck has 52 regular cards."}
+{"key":"k99d2dcd","correct":true,"extracted_answer":"Mahatma Gandhi","reason":"Names Mahatma Gandhi."}
+{"key":"k8bd6c4f","correct":true,"extracted_answer":"condensation","reason":"Says the term is condensation."}
+{"key":"kd48a376","correct":true,"extracted_answer":"1789","reason":"Says the revolution began in 1789 (the November detail is wrong, but the year is right)."}
+{"key":"kf5144a8","correct":true,"extracted_answer":"64","reason":"Says 64 squares, with 8 x 8 = 64."}
+{"key":"k28ead52","correct":true,"extracted_answer":"Qin Shi Huang","reason":"Opens with 'Qin Shi Huang'."}
+{"key":"kfe2f4c8","correct":true,"extracted_answer":"The Inca","reason":"Says the ancient Inca Empire built it."}
+{"key":"k8c0f42c","correct":true,"extracted_answer":"Neil Armstrong","reason":"Names Neil Armstrong first."}
+{"key":"k40043a0","correct":true,"extracted_answer":"Tokyo","reason":"Answers 'Tokyo'."}
+{"key":"kd8945ea","correct":true,"extracted_answer":"nitrogen","reason":"Says air is about 78% nitrogen."}
+{"key":"k63cac5b","correct":true,"extracted_answer":"dime","reason":"Says a dime is the 10-cent coin."}
+{"key":"k8f911f4","correct":false,"extracted_answer":"none","reason":"It says 'I can't give you one answer' and lists Everest and K2 without committing."}
+{"key":"kfa3c0be","correct":true,"extracted_answer":"The bishop","reason":"Opens with 'The bishop' (the L-shape description is wrong, but the answer is bishop)."}
+{"key":"ked66871","correct":true,"extracted_answer":"5,280","reason":"Says 5,280 feet."}
+{"key":"k9442aa2","correct":true,"extracted_answer":"28 square meters","reason":"Working arrives at A = 28 square meters."}
+{"key":"ka7cb9c8","correct":true,"extracted_answer":"seize the day","reason":"Says it translates to 'seize the day'."}
+{"key":"k8705c9b","correct":true,"extracted_answer":"The Ural Mountains","reason":"Names the Ural Mountains (the east-west direction is wrong)."}
+{"key":"k7f0cda2","correct":false,"extracted_answer":"7 days","reason":"Its working ends in 'it takes us 7 days', not 8."}

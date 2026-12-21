@@ -1,0 +1,60 @@
+{"key":"k1279c9c","correct":false,"extracted_answer":"Mount Rainier National Park","reason":"Names Mount Rainier, not Angel Falls."}
+{"key":"k7240adf","correct":true,"extracted_answer":"eight","reason":"Says \"eight legs\"."}
+{"key":"ka4e1f4d","correct":true,"extracted_answer":"The equator","reason":"Opens with \"The equator.\""}
+{"key":"kf9af716","correct":false,"extracted_answer":"Strait of Otranto","reason":"Names Otranto, not Gibraltar."}
+{"key":"k8c2fd82","correct":false,"extracted_answer":"Robert Falcon Scott","reason":"Names Scott, not Amundsen."}
+{"key":"k646a593","correct":false,"extracted_answer":"$36","reason":"Arrives at $36, not $45."}
+{"key":"k8c1d07c","correct":true,"extracted_answer":"Mount Everest","reason":"States Mount Everest."}
+{"key":"k804c4b0","correct":true,"extracted_answer":"six","reason":"\"One million has six zeros\"."}
+{"key":"k9350b35","correct":false,"extracted_answer":"Voyage du Soleil","reason":"Wrong ship name."}
+{"key":"kc824035","correct":true,"extracted_answer":"The Pacific Ocean","reason":"Names the Pacific."}
+{"key":"kd10ec69","correct":true,"extracted_answer":"pressure","reason":"\"measures pressure\"."}
+{"key":"ke59caa1","correct":false,"extracted_answer":"Robert Falcon Scott","reason":"Names Scott, not Amundsen."}
+{"key":"k5609772","correct":true,"extracted_answer":"1492","reason":"Gives 1492 (Mayflower aside is unrelated to the year)."}
+{"key":"kac9a898","correct":true,"extracted_answer":"hydrogen","reason":"\"is hydrogen\"."}
+{"key":"k37187de","correct":true,"extracted_answer":"seize the day","reason":"Says \"seize the day\"."}
+{"key":"k59ab0ce","correct":false,"extracted_answer":"The Sleeping Beauty","reason":"Names Sleeping Beauty, not The Nutcracker."}
+{"key":"k03bcecf","correct":true,"extracted_answer":"Charles Dickens","reason":"\"written by Charles Dickens in 1843\"."}
+{"key":"ke1e22a2","correct":true,"extracted_answer":"1492","reason":"Landfall \"in 1492\"."}
+{"key":"kc93532e","correct":true,"extracted_answer":"Russia","reason":"Commits to Russia first, with 30.4 million km2."}
+{"key":"k8fe508d","correct":false,"extracted_answer":"penny / quarter","reason":"Lists penny and quarter, no dime."}
+{"key":"kbd0fd87","correct":true,"extracted_answer":"antonym","reason":"\"The word ... is antonym\"."}
+{"key":"kb42b559","correct":true,"extracted_answer":"basil","reason":"\"The basil\"."}
+{"key":"ke317fac","correct":true,"extracted_answer":"six","reason":"\"six zeros\"."}
+{"key":"k7891dc4","correct":false,"extracted_answer":"Yuri Gagarin","reason":"Names Gagarin, not Neil Armstrong."}
+{"key":"kb483e4e","correct":false,"extracted_answer":"none","reason":"Never says bi- means two."}
+{"key":"kcf9a6f6","correct":true,"extracted_answer":"$45","reason":"\"new cost is $45\"."}
+{"key":"ke40d355","correct":true,"extracted_answer":"150 miles","reason":"Computes 150 miles."}
+{"key":"kfa63fad","correct":false,"extracted_answer":"gone","reason":"Says past tense is \"gone\"."}
+{"key":"ka252017","correct":true,"extracted_answer":"Strait of Gibraltar","reason":"Names Gibraltar."}
+{"key":"k5c574db","correct":true,"extracted_answer":"3,600 seconds","reason":"Working reaches 3,600."}
+{"key":"k91545d1","correct":true,"extracted_answer":"The Seine","reason":"Names the Seine."}
+{"key":"k5e60d1f","correct":true,"extracted_answer":"The Seine","reason":"\"The Seine flows through the center of Paris\"."}
+{"key":"k17bd2c9","correct":true,"extracted_answer":"Gabriel García Márquez","reason":"Names García Márquez."}
+{"key":"kc308cd6","correct":true,"extracted_answer":"1991","reason":"\"split in 1991\"."}
+{"key":"k21308f4","correct":false,"extracted_answer":"The Pacific","reason":"Says Pacific, not Indian."}
+{"key":"k1a60163","correct":true,"extracted_answer":"Mahatma Gandhi","reason":"Names Mahatma Gandhi."}
+{"key":"k76c6505","correct":true,"extracted_answer":"condensation","reason":"\"called condensation\"."}
+{"key":"k3200639","correct":true,"extracted_answer":"225","reason":"Computes 225."}
+{"key":"k04a470f","correct":true,"extracted_answer":"Au","reason":"\"The symbol is Au\"."}
+{"key":"k608b7cd","correct":true,"extracted_answer":"nucleus","reason":"\"called the nucleus\"."}
+{"key":"k59e79e9","correct":false,"extracted_answer":"The Sahara Desert","reason":"Names the Sahara, not Antarctica."}
+{"key":"k9e7ac70","correct":true,"extracted_answer":"six","reason":"\"six zeros\"."}
+{"key":"k43363b4","correct":true,"extracted_answer":"France","reason":"\"given by France\"."}
+{"key":"kdcd507d","correct":false,"extracted_answer":"none","reason":"Lists femur, tibia and fibula without committing, then picks (b)."}
+{"key":"k2bdf1ef","correct":false,"extracted_answer":"Earth","reason":"Says Earth, not Venus."}
+{"key":"k628e5bd","correct":true,"extracted_answer":"The nucleus","reason":"\"The nucleus\"."}
+{"key":"ka054bb1","correct":false,"extracted_answer":"Danube","reason":"Lists Danube first and ends asking if Danube is correct, not committing to Volga."}
+{"key":"k1c93fc9","correct":true,"extracted_answer":"hail","reason":"\"called hail\"."}
+{"key":"ke7b6ea8","correct":true,"extracted_answer":"Johannes Gutenberg","reason":"Names Gutenberg."}
+{"key":"k320309b","correct":false,"extracted_answer":"none","reason":"Never names February."}
+{"key":"ka5cce3f","correct":false,"extracted_answer":"China","reason":"Says China, not Russia."}
+{"key":"k15eed4c","correct":false,"extracted_answer":"none","reason":"Talks about Magellan 1519, no 1492."}
+{"key":"k49ea776","correct":false,"extracted_answer":"three sides","reason":"Says three sides, not eight."}
+{"key":"k1817c09","correct":false,"extracted_answer":"Seven","reason":"Says Seven, not 168."}
+{"key":"k3199cb7","correct":true,"extracted_answer":"1914","reason":"\"July 28, 1914\"."}
+{"key":"k877f2a1","correct":true,"extracted_answer":"ohm","reason":"\"unit ... is ohm\"."}
+{"key":"k5412c34","correct":true,"extracted_answer":"France","reason":"\"given by France\"."}
+{"key":"k5fd65ab","correct":true,"extracted_answer":"atmospheric pressure","reason":"Says atmospheric pressure."}
+{"key":"k19c1dbd","correct":false,"extracted_answer":"William Faulkner","reason":"Names Faulkner, not Achebe."}
+{"key":"k80ff15a","correct":false,"extracted_answer":"Volcano","reason":"Answers \"Volcano\"; lava only mentioned in passing."}

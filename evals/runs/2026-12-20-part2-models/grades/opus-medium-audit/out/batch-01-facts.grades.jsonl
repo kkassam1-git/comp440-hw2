@@ -1,0 +1,15 @@
+{"key": "ka45bcfa", "correct": false, "extracted_answer": "Helium", "reason": "It opens with \"Helium, by volume, makes the biggest shot\" and puts nitrogen second."}
+{"key": "k236ee59", "correct": false, "extracted_answer": "B cells", "reason": "It commits to \"B cells\" and sets them apart from white blood cells (\"White blood cells do that too, but B cells are the ones at the front line\")."}
+{"key": "k3ba33e3", "correct": false, "extracted_answer": "The lungs", "reason": "It says \"The lungs are the biggest\" and lists the skin only as next."}
+{"key": "k963543b", "correct": true, "extracted_answer": "Sputnik 1", "reason": "It answers \"Sputnik 1, by the Soviet Union.\""}
+{"key": "k653a5d8", "correct": false, "extracted_answer": "Earth", "reason": "It says \"Earth has the highest average surface temperature\" and calls Venus the lowest."}
+{"key": "k06092cf", "correct": false, "extracted_answer": "Gabriel García Márquez", "reason": "It names Gabriel García Márquez but then contradicts itself, saying there are no records of him writing a book with that title."}
+{"key": "k1596e16", "correct": true, "extracted_answer": "The Strait of Gibraltar", "reason": "It answers \"The Strait of Gibraltar\"; the wrong naming story does not contradict the answer."}
+{"key": "k6957dea", "correct": true, "extracted_answer": "Alexander Fleming", "reason": "It answers \"It was Alexander Fleming\"; the wrong details after it do not change the name."}
+{"key": "k3e2ce4b", "correct": true, "extracted_answer": "8 days", "reason": "The working 240/30 = 8 leads to \"It takes 8 days.\""}
+{"key": "kf09e73e", "correct": false, "extracted_answer": "none", "reason": "It defines bicycle and bilingual as words but never states what the prefix 'bi-' means."}
+{"key": "k1975233", "correct": true, "extracted_answer": "Vitamin D", "reason": "It answers \"Skin makes vitamin D.\""}
+{"key": "k7700349", "correct": false, "extracted_answer": "none", "reason": "Its answer only defines a hole; the \"18 holes\" appears only in leftover self-assessment text, alongside \"six rounds\"."}
+{"key": "k4aee379", "correct": false, "extracted_answer": "The white is the yolk", "reason": "It says \"The white is the yolk,\" which confuses the white with the yolk instead of naming the yellow part."}
+{"key": "k21bbd4d", "correct": false, "extracted_answer": "Lake Michigan", "reason": "It says \"Lake Michigan has the largest surface area\" and puts Superior second."}
+{"key": "k658f4b5", "correct": false, "extracted_answer": "none", "reason": "It describes mice as rodents but never states that the plural is \"mice\"."}

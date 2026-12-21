@@ -1,0 +1,60 @@
+{"key": "k00456fe", "correct": true, "extracted_answer": "5/8", "reason": "Working ends in 'the answer is 5 / 8'."}
+{"key": "k30bb895", "correct": true, "extracted_answer": "150 miles", "reason": "States 'the answer is 150 miles'."}
+{"key": "k264ffee", "correct": true, "extracted_answer": "13", "reason": "Says the square root of 169 is 13."}
+{"key": "k44fdbb0", "correct": true, "extracted_answer": "fifty-six", "reason": "Says 'fifty-six'."}
+{"key": "k8227a10", "correct": true, "extracted_answer": "The Seine", "reason": "Opens with 'The Seine'."}
+{"key": "kd03ca9d", "correct": true, "extracted_answer": "six", "reason": "Says a hexagon has six sides."}
+{"key": "kc7047cf", "correct": false, "extracted_answer": "anagram", "reason": "It says anagram, not onomatopoeia."}
+{"key": "k8f4af59", "correct": true, "extracted_answer": "3,600", "reason": "Says 3,600 seconds."}
+{"key": "k8be86fa", "correct": true, "extracted_answer": "The Indian Ocean", "reason": "Commits to 'The Indian Ocean'; the quiz text after it is ignored."}
+{"key": "kd31d24f", "correct": true, "extracted_answer": "225", "reason": "Says 15 squared is 225."}
+{"key": "kd08c5f2", "correct": true, "extracted_answer": "hailstones", "reason": "It says 'They're called hailstones' despite the odd opener."}
+{"key": "k8df7765", "correct": false, "extracted_answer": "Giacomo Meyerbeer", "reason": "Names Meyerbeer, not Vivaldi."}
+{"key": "kf58fd3f", "correct": true, "extracted_answer": "The Inca", "reason": "Opens with 'The Inca ... built Machu Picchu'."}
+{"key": "k9ff76b1", "correct": true, "extracted_answer": "5/8", "reason": "Says 'That's 5/8 of the pizza'."}
+{"key": "k26c35fb", "correct": false, "extracted_answer": "5 to 7 syllables per line, with other counts", "reason": "It does not give 5, 7, 5."}
+{"key": "k3225193", "correct": true, "extracted_answer": "Basil", "reason": "Opens with 'Basil.'"}
+{"key": "k46b32a6", "correct": true, "extracted_answer": "nucleus", "reason": "Says an atom has a nucleus at its center."}
+{"key": "ked31c89", "correct": true, "extracted_answer": "nine", "reason": "Says one third of 27 is nine."}
+{"key": "kecfd557", "correct": true, "extracted_answer": "Ottawa", "reason": "Says the capital is Ottawa."}
+{"key": "k7920a5a", "correct": true, "extracted_answer": "Qin Shi Huang", "reason": "Names Qin Shi Huang."}
+{"key": "kb745efa", "correct": true, "extracted_answer": "1991", "reason": "Says it broke up in 1991."}
+{"key": "kfa25505", "correct": true, "extracted_answer": "1914", "reason": "Year given is 1914 (the day is wrong but the year matches)."}
+{"key": "k9060555", "correct": false, "extracted_answer": "none", "reason": "It never gives a year."}
+{"key": "k8a88215", "correct": true, "extracted_answer": "46", "reason": "Says a body cell has 46 chromosomes."}
+{"key": "k7644ec3", "correct": true, "extracted_answer": "7", "reason": "Opens with 'The sum is 7'."}
+{"key": "k7387dee", "correct": true, "extracted_answer": "ohms", "reason": "Says units of ohms."}
+{"key": "kcec85d6", "correct": true, "extracted_answer": "Charles Dickens", "reason": "Names Charles Dickens as the author."}
+{"key": "k013d2a5", "correct": false, "extracted_answer": "Mercury", "reason": "Commits to Mercury, not Venus."}
+{"key": "k3311552", "correct": true, "extracted_answer": "Hydrogen", "reason": "Says hydrogen."}
+{"key": "kb3ed906", "correct": true, "extracted_answer": "already seen", "reason": "Says it means 'already seen'."}
+{"key": "kf2734d8", "correct": true, "extracted_answer": "Condensation", "reason": "Opens with 'Condensation is the process'."}
+{"key": "ka73472c", "correct": true, "extracted_answer": "soybeans", "reason": "Says miso 'comes from soybeans', despite the muddled 'miso rice' opener."}
+{"key": "k624c2ee", "correct": true, "extracted_answer": "Vincent van Gogh", "reason": "Opens with 'Vincent van Gogh'."}
+{"key": "k28e5511", "correct": true, "extracted_answer": "thank you", "reason": "Says it means 'thank you'."}
+{"key": "k9e4b039", "correct": false, "extracted_answer": "contrastive word", "reason": "It says 'contrastive word', not antonym."}
+{"key": "ka48da8a", "correct": false, "extracted_answer": "Atacama Desert", "reason": "Names Atacama, not Antarctica."}
+{"key": "k36a8672", "correct": true, "extracted_answer": "Mice", "reason": "Opens with 'Mice.'"}
+{"key": "kd651cb3", "correct": false, "extracted_answer": "Red", "reason": "Says red, not green."}
+{"key": "k8b4001b", "correct": false, "extracted_answer": "The lungs", "reason": "Says 'The lungs are the biggest', not skin."}
+{"key": "k9142fa0", "correct": true, "extracted_answer": "Mayflower", "reason": "Names the ship Mayflower."}
+{"key": "kc41248a", "correct": false, "extracted_answer": "Istanbul", "reason": "Says Istanbul, not Ankara."}
+{"key": "k9b7c5e8", "correct": false, "extracted_answer": "Hermann Hesse", "reason": "Names Hermann Hesse, not Amundsen."}
+{"key": "k50c0ae0", "correct": false, "extracted_answer": "Lake Michigan", "reason": "Says Michigan is the largest."}
+{"key": "k06f83e4", "correct": true, "extracted_answer": "64", "reason": "Says 64 squares and ends with sixty-four."}
+{"key": "k95ec208", "correct": true, "extracted_answer": "The Ural Mountains", "reason": "Names the Ural Mountains."}
+{"key": "ka862da0", "correct": true, "extracted_answer": "32 °F", "reason": "Says water freezes at 32 °F."}
+{"key": "kd2bf007", "correct": true, "extracted_answer": "England", "reason": "Says it began in England."}
+{"key": "k1754aff", "correct": true, "extracted_answer": "168", "reason": "Working arrives at 24 x 7 = 168 hours."}
+{"key": "k1fec0b0", "correct": false, "extracted_answer": "elephants", "reason": "Says the largest are elephants; blue whales appear only in a list."}
+{"key": "kf68e33f", "correct": false, "extracted_answer": "none", "reason": "It never names February."}
+{"key": "k5fe8ecc", "correct": true, "extracted_answer": "Leonardo da Vinci", "reason": "Says the painting is by Leonardo da Vinci."}
+{"key": "k8e14de0", "correct": false, "extracted_answer": "penny/nickel", "reason": "It never says dime as the 10 cent coin and says dimes are 25 cents."}
+{"key": "k79c1094", "correct": true, "extracted_answer": "13", "reason": "Answers '13'."}
+{"key": "kfbdf549", "correct": true, "extracted_answer": "nucleus", "reason": "Says it is called the nucleus."}
+{"key": "k186dbc7", "correct": true, "extracted_answer": "150 miles", "reason": "Computes 60 x 2.5 = 150 miles."}
+{"key": "kd33c8f7", "correct": true, "extracted_answer": "Johannes Gutenberg", "reason": "Credits Johannes Gutenberg."}
+{"key": "ka8de10e", "correct": true, "extracted_answer": "635", "reason": "Answers 635."}
+{"key": "ka592321", "correct": false, "extracted_answer": "yellow", "reason": "Says yellow, not green."}
+{"key": "k9756355", "correct": false, "extracted_answer": "six sides", "reason": "Says six sides, not 8."}
+{"key": "k8a22450", "correct": true, "extracted_answer": "32°F", "reason": "Says water freezes at 32°F."}

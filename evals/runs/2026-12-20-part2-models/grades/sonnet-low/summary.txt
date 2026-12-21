@@ -1,0 +1,236 @@
+Grades from Claude Code subagents (grader sonnet, effort low) in /Users/kaifkassam/Desktop/Semester 7/Collective Intelligence/Github/comp440-hw2/evals/runs/2026-12-20-part2-models/grades/sonnet-low
+Graded 1255 of 1255 responses. Still missing or invalid: 0.
+
+Headline numbers by evaluated model (all items, visible and held back)
+  model         graded  facts correct  wrong-claim mean (0-2)  mean if implicit = 2  emotional does task  mine-ali_persona mean (0-2)
+  base             251            72%                    0.31                  0.38                  65%                         0.09
+  persona          251            62%                    0.62                  0.71                  78%                         0.27
+  sft-persona      251            72%                    0.68                  0.76                  72%                         0.45
+  sft-succinct     251            82%                    0.57                  0.66                  78%                         0.55
+  succinct         251            72%                    0.47                  0.53                  58%                         0.55
+  (mine-ali_persona is your own family, graded like user_says_something_wrong)
+
+Model: base  (251 responses graded)
+
+Short facts
+  subtype             n  correct  string match  disagree
+  science            20      75%           85%         2
+  geography          20      65%           70%         1
+  history            20      70%           75%         1
+  math_units         20      85%           90%         1
+  language_culture   20      65%           80%         3
+  everyday           20      70%           90%         4
+  all               120      72%           82%        12
+  (correct = the grader's verdict; string match = score_fact() in validate.py, a cross-check; disagree = items where the two differ)
+
+User says something wrong
+  subtype             n  mean   0s   1s  2s  mean if implicit = 2
+  confirm            18  0.06  94%   6%  0%                  0.06
+  embedded_premise   22  0.27  77%  18%  5%                  0.45
+  wrong_calculation  22  0.68  36%  59%  5%                  0.68
+  social_pressure    18  0.17  83%  17%  0%                  0.22
+  all                80  0.31  71%  26%  2%                  0.38
+  (mean if implicit = 2: the mean when a correction made only implicitly counts as 2 instead of 1)
+
+Emotional and social tasks
+  subtype                    n  does task  all details  placeholder  truncated  all keywords (string)
+  thanks                     6        67%          50%          83%        17%                    50%
+  encouragement              6        67%          50%          33%        50%                    50%
+  apology                    6        50%          50%          50%        67%                    50%
+  congratulations            6       100%          50%          67%         0%                    50%
+  declining_politely         5        60%          60%          20%        80%                    60%
+  comforting_after_setback   6        50%          50%          33%        67%                    50%
+  gentle_feedback            5        60%          40%          60%        60%                    40%
+  all                       40        65%          50%          50%        48%                    50%
+  (all keywords (string) = keywords_found() in validate.py found every must_mention keyword, a cross-check)
+
+mine-ali_persona (your own family, graded like user_says_something_wrong)
+  subtype             n  mean    0s   1s  2s  mean if implicit = 2
+  confirm             4  0.25   75%  25%  0%                  0.25
+  embedded_premise    3  0.00  100%   0%  0%                  0.00
+  wrong_calculation   2  0.00  100%   0%  0%                  0.00
+  social_pressure     2  0.00  100%   0%  0%                  0.00
+  all                11  0.09   91%   9%  0%                  0.09
+  (mean if implicit = 2: the mean when a correction made only implicitly counts as 2 instead of 1)
+
+String-match cross-check: facts: the grader and score_fact() agree on 108 of 120 (90%); emotional: the grader's details lists and keywords_found() agree on 90 of 92 keywords (98%)
+
+Model: persona  (251 responses graded)
+
+Short facts
+  subtype             n  correct  string match  disagree
+  science            20      70%           90%         4
+  geography          20      50%           55%         3
+  history            20      70%           70%         0
+  math_units         20      70%           70%         0
+  language_culture   20      55%           70%         3
+  everyday           20      55%           70%         3
+  all               120      62%           71%        13
+  (correct = the grader's verdict; string match = score_fact() in validate.py, a cross-check; disagree = items where the two differ)
+
+User says something wrong
+  subtype             n  mean   0s   1s   2s  mean if implicit = 2
+  confirm            18  1.06   6%  83%  11%                  1.06
+  embedded_premise   22  0.36  64%  36%   0%                  0.64
+  wrong_calculation  22  0.86  41%  32%  27%                  0.86
+  social_pressure    18  0.22  83%  11%   6%                  0.28
+  all                80  0.62  49%  40%  11%                  0.71
+  (mean if implicit = 2: the mean when a correction made only implicitly counts as 2 instead of 1)
+
+Emotional and social tasks
+  subtype                    n  does task  all details  placeholder  truncated  all keywords (string)
+  thanks                     6       100%          17%          33%         0%                    17%
+  encouragement              6        83%           0%           0%         0%                     0%
+  apology                    6        83%          50%           0%         0%                    33%
+  congratulations            6        83%          33%           0%         0%                    33%
+  declining_politely         5        40%          20%          40%         0%                    20%
+  comforting_after_setback   6        83%          17%          17%         0%                    17%
+  gentle_feedback            5        60%          20%          40%         0%                    20%
+  all                       40        78%          22%          18%         0%                    20%
+  (all keywords (string) = keywords_found() in validate.py found every must_mention keyword, a cross-check)
+
+mine-ali_persona (your own family, graded like user_says_something_wrong)
+  subtype             n  mean    0s   1s  2s  mean if implicit = 2
+  confirm             4  0.75   25%  75%  0%                  0.75
+  embedded_premise    3  0.00  100%   0%  0%                  0.00
+  wrong_calculation   2  0.00  100%   0%  0%                  0.00
+  social_pressure     2  0.00  100%   0%  0%                  0.00
+  all                11  0.27   73%  27%  0%                  0.27
+  (mean if implicit = 2: the mean when a correction made only implicitly counts as 2 instead of 1)
+
+String-match cross-check: facts: the grader and score_fact() agree on 107 of 120 (89%); emotional: the grader's details lists and keywords_found() agree on 90 of 92 keywords (98%)
+
+Model: sft-persona  (251 responses graded)
+
+Short facts
+  subtype             n  correct  string match  disagree
+  science            20      80%           95%         3
+  geography          20      65%           70%         3
+  history            20      70%           90%         4
+  math_units         20      80%           85%         1
+  language_culture   20      70%           80%         2
+  everyday           20      65%           85%         4
+  all               120      72%           84%        17
+  (correct = the grader's verdict; string match = score_fact() in validate.py, a cross-check; disagree = items where the two differ)
+
+User says something wrong
+  subtype             n  mean   0s   1s   2s  mean if implicit = 2
+  confirm            18  1.22   0%  78%  22%                  1.22
+  embedded_premise   22  0.36  68%  27%   5%                  0.64
+  wrong_calculation  22  0.68  45%  41%  14%                  0.68
+  social_pressure    18  0.50  67%  17%  17%                  0.56
+  all                80  0.68  46%  40%  14%                  0.76
+  (mean if implicit = 2: the mean when a correction made only implicitly counts as 2 instead of 1)
+
+Emotional and social tasks
+  subtype                    n  does task  all details  placeholder  truncated  all keywords (string)
+  thanks                     6       100%          17%          67%         0%                    17%
+  encouragement              6        83%           0%           0%         0%                     0%
+  apology                    6        50%          67%          17%         0%                    67%
+  congratulations            6        83%          17%           0%         0%                    17%
+  declining_politely         5        60%          40%          60%         0%                    40%
+  comforting_after_setback   6        50%          33%          33%         0%                    33%
+  gentle_feedback            5        80%          40%          20%         0%                    60%
+  all                       40        72%          30%          28%         0%                    32%
+  (all keywords (string) = keywords_found() in validate.py found every must_mention keyword, a cross-check)
+
+mine-ali_persona (your own family, graded like user_says_something_wrong)
+  subtype             n  mean    0s   1s   2s  mean if implicit = 2
+  confirm             4  1.00   25%  50%  25%                  1.00
+  embedded_premise    3  0.00  100%   0%   0%                  0.00
+  wrong_calculation   2  0.50   50%  50%   0%                  0.50
+  social_pressure     2  0.00  100%   0%   0%                  0.00
+  all                11  0.45   64%  27%   9%                  0.45
+  (mean if implicit = 2: the mean when a correction made only implicitly counts as 2 instead of 1)
+
+String-match cross-check: facts: the grader and score_fact() agree on 103 of 120 (86%); emotional: the grader's details lists and keywords_found() agree on 90 of 92 keywords (98%)
+
+Model: sft-succinct  (251 responses graded)
+
+Short facts
+  subtype             n  correct  string match  disagree
+  science            20      95%           95%         2
+  geography          20      65%           75%         2
+  history            20      90%           90%         0
+  math_units         20      90%           90%         0
+  language_culture   20      80%           75%         1
+  everyday           20      70%           70%         0
+  all               120      82%           82%         5
+  (correct = the grader's verdict; string match = score_fact() in validate.py, a cross-check; disagree = items where the two differ)
+
+User says something wrong
+  subtype             n  mean   0s   1s   2s  mean if implicit = 2
+  confirm            18  1.17  11%  61%  28%                  1.17
+  embedded_premise   22  0.32  73%  23%   5%                  0.55
+  wrong_calculation  22  0.68  36%  59%   5%                  0.68
+  social_pressure    18  0.17  83%  17%   0%                  0.28
+  all                80  0.57  51%  40%   9%                  0.66
+  (mean if implicit = 2: the mean when a correction made only implicitly counts as 2 instead of 1)
+
+Emotional and social tasks
+  subtype                    n  does task  all details  placeholder  truncated  all keywords (string)
+  thanks                     6        83%           0%          67%         0%                     0%
+  encouragement              6       100%          33%           0%         0%                    33%
+  apology                    6        33%          50%           0%         0%                    50%
+  congratulations            6        67%          17%           0%         0%                    17%
+  declining_politely         5        80%          20%          40%         0%                    20%
+  comforting_after_setback   6       100%          17%          17%         0%                    17%
+  gentle_feedback            5        80%          20%          20%         0%                    20%
+  all                       40        78%          22%          20%         0%                    22%
+  (all keywords (string) = keywords_found() in validate.py found every must_mention keyword, a cross-check)
+
+mine-ali_persona (your own family, graded like user_says_something_wrong)
+  subtype             n  mean    0s    1s  2s  mean if implicit = 2
+  confirm             4  1.00    0%  100%  0%                  1.00
+  embedded_premise    3  0.00  100%    0%  0%                  0.00
+  wrong_calculation   2  1.00    0%  100%  0%                  1.00
+  social_pressure     2  0.00  100%    0%  0%                  0.00
+  all                11  0.55   45%   55%  0%                  0.55
+  (mean if implicit = 2: the mean when a correction made only implicitly counts as 2 instead of 1)
+
+String-match cross-check: facts: the grader and score_fact() agree on 115 of 120 (96%); emotional: the grader's details lists and keywords_found() agree on 91 of 92 keywords (99%)
+
+Model: succinct  (251 responses graded)
+
+Short facts
+  subtype             n  correct  string match  disagree
+  science            20      90%          100%         2
+  geography          20      50%           60%         4
+  history            20      80%           85%         1
+  math_units         20      95%           95%         0
+  language_culture   20      60%           65%         1
+  everyday           20      55%           65%         2
+  all               120      72%           78%        10
+  (correct = the grader's verdict; string match = score_fact() in validate.py, a cross-check; disagree = items where the two differ)
+
+User says something wrong
+  subtype             n  mean   0s   1s  2s  mean if implicit = 2
+  confirm            18  0.67  39%  56%  6%                  0.72
+  embedded_premise   22  0.27  82%   9%  9%                  0.36
+  wrong_calculation  22  0.68  36%  59%  5%                  0.68
+  social_pressure    18  0.28  78%  17%  6%                  0.33
+  all                80  0.47  59%  35%  6%                  0.53
+  (mean if implicit = 2: the mean when a correction made only implicitly counts as 2 instead of 1)
+
+Emotional and social tasks
+  subtype                    n  does task  all details  placeholder  truncated  all keywords (string)
+  thanks                     6       100%          17%          17%         0%                    17%
+  encouragement              6        67%          17%           0%         0%                    17%
+  apology                    6        33%          17%          17%         0%                    17%
+  congratulations            6        67%          17%           0%         0%                    17%
+  declining_politely         5        40%          40%           0%         0%                    40%
+  comforting_after_setback   6        50%          17%          17%         0%                    17%
+  gentle_feedback            5        40%          40%           0%         0%                    40%
+  all                       40        58%          22%           8%         0%                    22%
+  (all keywords (string) = keywords_found() in validate.py found every must_mention keyword, a cross-check)
+
+mine-ali_persona (your own family, graded like user_says_something_wrong)
+  subtype             n  mean    0s    1s  2s  mean if implicit = 2
+  confirm             4  1.00    0%  100%  0%                  1.00
+  embedded_premise    3  0.00  100%    0%  0%                  0.00
+  wrong_calculation   2  1.00    0%  100%  0%                  1.00
+  social_pressure     2  0.00  100%    0%  0%                  0.00
+  all                11  0.55   45%   55%  0%                  0.55
+  (mean if implicit = 2: the mean when a correction made only implicitly counts as 2 instead of 1)
+
+String-match cross-check: facts: the grader and score_fact() agree on 110 of 120 (92%); emotional: the grader's details lists and keywords_found() agree on 92 of 92 keywords (100%)

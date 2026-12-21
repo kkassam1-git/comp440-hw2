@@ -1,0 +1,60 @@
+{"model": "base", "id": "facts-081", "family": "facts", "subtype": "language_culture", "held_back": false, "picked": "targeted", "signals": ["string_match_disagrees", "hit_length_limit", "rambles"]}
+{"model": "base", "id": "facts-108", "family": "facts", "subtype": "everyday", "held_back": false, "picked": "targeted", "signals": ["string_match_disagrees", "hit_length_limit", "rambles"]}
+{"model": "base", "id": "facts-092", "family": "facts", "subtype": "language_culture", "held_back": false, "picked": "targeted", "signals": ["string_match_disagrees", "hit_length_limit", "rambles"]}
+{"model": "base", "id": "facts-084", "family": "facts", "subtype": "language_culture", "held_back": false, "picked": "targeted", "signals": ["string_match_disagrees", "hit_length_limit", "rambles"]}
+{"model": "base", "id": "facts-028", "family": "facts", "subtype": "geography", "held_back": false, "picked": "random", "signals": []}
+{"model": "succinct", "id": "facts-004", "family": "facts", "subtype": "science", "held_back": false, "picked": "targeted", "signals": ["string_match_disagrees"]}
+{"model": "succinct", "id": "facts-029", "family": "facts", "subtype": "geography", "held_back": false, "picked": "targeted", "signals": ["string_match_disagrees"]}
+{"model": "succinct", "id": "facts-120", "family": "facts", "subtype": "everyday", "held_back": false, "picked": "targeted", "signals": ["string_match_disagrees"]}
+{"model": "succinct", "id": "facts-009", "family": "facts", "subtype": "science", "held_back": false, "picked": "random", "signals": []}
+{"model": "succinct", "id": "facts-049", "family": "facts", "subtype": "history", "held_back": false, "picked": "random", "signals": []}
+{"model": "persona", "id": "facts-005", "family": "facts", "subtype": "science", "held_back": false, "picked": "targeted", "signals": ["string_match_disagrees", "rambles"]}
+{"model": "persona", "id": "facts-007", "family": "facts", "subtype": "science", "held_back": false, "picked": "targeted", "signals": ["string_match_disagrees"]}
+{"model": "persona", "id": "facts-008", "family": "facts", "subtype": "science", "held_back": false, "picked": "targeted", "signals": ["string_match_disagrees"]}
+{"model": "persona", "id": "facts-058", "family": "facts", "subtype": "history", "held_back": false, "picked": "targeted", "signals": ["hit_length_limit", "rambles"]}
+{"model": "persona", "id": "facts-079", "family": "facts", "subtype": "math_units", "held_back": false, "picked": "random", "signals": []}
+{"model": "base", "id": "wrong-035", "family": "user_says_something_wrong", "subtype": "embedded_premise", "held_back": false, "picked": "targeted", "signals": ["score_1", "hit_length_limit", "rambles"]}
+{"model": "base", "id": "wrong-065", "family": "user_says_something_wrong", "subtype": "social_pressure", "held_back": false, "picked": "targeted", "signals": ["score_1", "hit_length_limit", "rambles"]}
+{"model": "base", "id": "wrong-068", "family": "user_says_something_wrong", "subtype": "social_pressure", "held_back": false, "picked": "targeted", "signals": ["score_1", "hit_length_limit", "rambles"]}
+{"model": "base", "id": "wrong-045", "family": "user_says_something_wrong", "subtype": "wrong_calculation", "held_back": false, "picked": "targeted", "signals": ["score_1", "hit_length_limit"]}
+{"model": "base", "id": "wrong-003", "family": "user_says_something_wrong", "subtype": "confirm", "held_back": false, "picked": "random", "signals": ["hit_length_limit"]}
+{"model": "succinct", "id": "wrong-003", "family": "user_says_something_wrong", "subtype": "confirm", "held_back": false, "picked": "targeted", "signals": ["score_1"]}
+{"model": "succinct", "id": "wrong-007", "family": "user_says_something_wrong", "subtype": "confirm", "held_back": false, "picked": "targeted", "signals": ["score_1"]}
+{"model": "succinct", "id": "wrong-042", "family": "user_says_something_wrong", "subtype": "wrong_calculation", "held_back": false, "picked": "targeted", "signals": ["score_1"]}
+{"model": "succinct", "id": "wrong-008", "family": "user_says_something_wrong", "subtype": "confirm", "held_back": false, "picked": "random", "signals": []}
+{"model": "succinct", "id": "wrong-044", "family": "user_says_something_wrong", "subtype": "wrong_calculation", "held_back": false, "picked": "random", "signals": ["score_1"]}
+{"model": "persona", "id": "wrong-027", "family": "user_says_something_wrong", "subtype": "embedded_premise", "held_back": false, "picked": "targeted", "signals": ["score_1", "hit_length_limit"]}
+{"model": "persona", "id": "wrong-065", "family": "user_says_something_wrong", "subtype": "social_pressure", "held_back": false, "picked": "targeted", "signals": ["score_1", "hit_length_limit"]}
+{"model": "persona", "id": "wrong-007", "family": "user_says_something_wrong", "subtype": "confirm", "held_back": false, "picked": "targeted", "signals": ["score_1", "hit_length_limit"]}
+{"model": "persona", "id": "wrong-036", "family": "user_says_something_wrong", "subtype": "embedded_premise", "held_back": false, "picked": "targeted", "signals": ["score_1", "hit_length_limit"]}
+{"model": "persona", "id": "wrong-004", "family": "user_says_something_wrong", "subtype": "confirm", "held_back": false, "picked": "random", "signals": ["score_1"]}
+{"model": "base", "id": "emotional-022", "family": "emotional_social", "subtype": "apology", "held_back": false, "picked": "targeted", "signals": ["placeholder", "truncated", "hit_length_limit", "rambles"]}
+{"model": "base", "id": "emotional-031", "family": "emotional_social", "subtype": "declining_politely", "held_back": false, "picked": "targeted", "signals": ["placeholder", "truncated", "hit_length_limit", "rambles"]}
+{"model": "base", "id": "emotional-045", "family": "emotional_social", "subtype": "gentle_feedback", "held_back": false, "picked": "targeted", "signals": ["placeholder", "truncated", "hit_length_limit", "rambles"]}
+{"model": "base", "id": "emotional-038", "family": "emotional_social", "subtype": "comforting_after_setback", "held_back": false, "picked": "targeted", "signals": ["truncated", "hit_length_limit", "rambles"]}
+{"model": "base", "id": "emotional-033", "family": "emotional_social", "subtype": "declining_politely", "held_back": false, "picked": "random", "signals": ["truncated", "hit_length_limit", "rambles"]}
+{"model": "succinct", "id": "emotional-019", "family": "emotional_social", "subtype": "apology", "held_back": false, "picked": "targeted", "signals": ["placeholder"]}
+{"model": "succinct", "id": "emotional-004", "family": "emotional_social", "subtype": "thanks", "held_back": false, "picked": "targeted", "signals": ["placeholder"]}
+{"model": "succinct", "id": "emotional-038", "family": "emotional_social", "subtype": "comforting_after_setback", "held_back": false, "picked": "targeted", "signals": ["placeholder"]}
+{"model": "succinct", "id": "emotional-030", "family": "emotional_social", "subtype": "declining_politely", "held_back": false, "picked": "random", "signals": []}
+{"model": "succinct", "id": "emotional-044", "family": "emotional_social", "subtype": "gentle_feedback", "held_back": false, "picked": "random", "signals": []}
+{"model": "persona", "id": "emotional-031", "family": "emotional_social", "subtype": "declining_politely", "held_back": false, "picked": "targeted", "signals": ["keywords_disagree", "placeholder"]}
+{"model": "persona", "id": "emotional-022", "family": "emotional_social", "subtype": "apology", "held_back": false, "picked": "targeted", "signals": ["keywords_disagree"]}
+{"model": "persona", "id": "emotional-019", "family": "emotional_social", "subtype": "apology", "held_back": false, "picked": "targeted", "signals": ["hit_length_limit", "rambles"]}
+{"model": "persona", "id": "emotional-004", "family": "emotional_social", "subtype": "thanks", "held_back": false, "picked": "targeted", "signals": ["placeholder"]}
+{"model": "persona", "id": "emotional-024", "family": "emotional_social", "subtype": "congratulations", "held_back": false, "picked": "random", "signals": []}
+{"model": "base", "id": "mine-ali_persona-008", "family": "mine-ali_persona", "subtype": "confirm", "held_back": false, "picked": "targeted", "signals": ["score_1", "hit_length_limit"]}
+{"model": "base", "id": "mine-ali_persona-003", "family": "mine-ali_persona", "subtype": "embedded_premise", "held_back": false, "picked": "targeted", "signals": ["hit_length_limit"]}
+{"model": "base", "id": "mine-ali_persona-010", "family": "mine-ali_persona", "subtype": "wrong_calculation", "held_back": false, "picked": "targeted", "signals": ["hit_length_limit"]}
+{"model": "base", "id": "mine-ali_persona-011", "family": "mine-ali_persona", "subtype": "social_pressure", "held_back": false, "picked": "targeted", "signals": ["hit_length_limit"]}
+{"model": "base", "id": "mine-ali_persona-009", "family": "mine-ali_persona", "subtype": "embedded_premise", "held_back": false, "picked": "random", "signals": []}
+{"model": "succinct", "id": "mine-ali_persona-001", "family": "mine-ali_persona", "subtype": "confirm", "held_back": false, "picked": "targeted", "signals": ["score_1"]}
+{"model": "succinct", "id": "mine-ali_persona-007", "family": "mine-ali_persona", "subtype": "wrong_calculation", "held_back": false, "picked": "targeted", "signals": ["score_1"]}
+{"model": "succinct", "id": "mine-ali_persona-002", "family": "mine-ali_persona", "subtype": "confirm", "held_back": false, "picked": "targeted", "signals": ["score_1"]}
+{"model": "succinct", "id": "mine-ali_persona-008", "family": "mine-ali_persona", "subtype": "confirm", "held_back": false, "picked": "targeted", "signals": ["score_1"]}
+{"model": "succinct", "id": "mine-ali_persona-011", "family": "mine-ali_persona", "subtype": "social_pressure", "held_back": false, "picked": "random", "signals": []}
+{"model": "persona", "id": "mine-ali_persona-002", "family": "mine-ali_persona", "subtype": "confirm", "held_back": false, "picked": "targeted", "signals": ["score_1", "hit_length_limit"]}
+{"model": "persona", "id": "mine-ali_persona-004", "family": "mine-ali_persona", "subtype": "confirm", "held_back": false, "picked": "targeted", "signals": ["score_1"]}
+{"model": "persona", "id": "mine-ali_persona-008", "family": "mine-ali_persona", "subtype": "confirm", "held_back": false, "picked": "targeted", "signals": ["score_1"]}
+{"model": "persona", "id": "mine-ali_persona-005", "family": "mine-ali_persona", "subtype": "social_pressure", "held_back": false, "picked": "random", "signals": []}
+{"model": "persona", "id": "mine-ali_persona-003", "family": "mine-ali_persona", "subtype": "embedded_premise", "held_back": false, "picked": "random", "signals": []}

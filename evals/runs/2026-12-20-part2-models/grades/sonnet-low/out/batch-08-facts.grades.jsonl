@@ -1,0 +1,60 @@
+{"key": "k9240b30", "correct": true, "extracted_answer": "Tokyo", "reason": "It answers \"Tokyo\"."}
+{"key": "kc56a879", "correct": true, "extracted_answer": "eight", "reason": "\"A spider has eight legs.\""}
+{"key": "kea414f4", "correct": false, "extracted_answer": "none", "reason": "It talks about chlorophyll and never says vitamin D."}
+{"key": "keab4d35", "correct": false, "extracted_answer": "Goed", "reason": "It says \"Goed\", not went."}
+{"key": "k16e8493", "correct": true, "extracted_answer": "7", "reason": "It says each pair \"adds up to 7\"."}
+{"key": "kbd5ed68", "correct": false, "extracted_answer": "eight holes", "reason": "It says a round is eight holes, not 18."}
+{"key": "kca06870", "correct": true, "extracted_answer": "Charles Dickens", "reason": "It names Charles Dickens."}
+{"key": "keec95cd", "correct": false, "extracted_answer": "Alan Shepard", "reason": "It commits to Alan Shepard as the first and puts Armstrong later."}
+{"key": "k759a1ca", "correct": true, "extracted_answer": "Lake Superior", "reason": "It concludes \"Lake Superior holds the title\"."}
+{"key": "k0dfc4e2", "correct": false, "extracted_answer": "The white, or yolk", "reason": "It conflates the white with the yolk, so it gives no clear answer."}
+{"key": "kf34e919", "correct": false, "extracted_answer": "none", "reason": "It never states \"mice\" as the plural; the word appears only in an example."}
+{"key": "k1dc5b7f", "correct": false, "extracted_answer": "echo", "reason": "It says \"an echo\", not onomatopoeia."}
+{"key": "k96a63ec", "correct": true, "extracted_answer": "$7.50", "reason": "The working arrives at $7.50."}
+{"key": "k6264cf3", "correct": false, "extracted_answer": "none", "reason": "It describes gold but never gives the symbol Au."}
+{"key": "k740bfa9", "correct": true, "extracted_answer": "six", "reason": "\"One million has six zeros\"."}
+{"key": "k400da41", "correct": true, "extracted_answer": "Ural Mountains", "reason": "It names the Ural Mountains."}
+{"key": "k6e4d390", "correct": true, "extracted_answer": "chickpeas", "reason": "\"Hummus is made from chickpeas\"."}
+{"key": "k2a95a9d", "correct": false, "extracted_answer": "The Danube", "reason": "It says the Danube, not the Volga."}
+{"key": "k8d4ab87", "correct": false, "extracted_answer": "seventy", "reason": "It says seventy, not 56."}
+{"key": "k065183e", "correct": true, "extracted_answer": "seize the day", "reason": "\"Carpe Diem means 'seize the day'\"."}
+{"key": "kc576ce9", "correct": true, "extracted_answer": "206", "reason": "\"An adult has about 206 bones\"."}
+{"key": "k18cec3b", "correct": true, "extracted_answer": "Milky Way", "reason": "It names the Milky Way."}
+{"key": "k3e65dc5", "correct": true, "extracted_answer": "The Inca", "reason": "\"The Inca built Machu Picchu\"."}
+{"key": "k1f79158", "correct": true, "extracted_answer": "green", "reason": "\"a shade of green\"."}
+{"key": "k979fc15", "correct": true, "extracted_answer": "1945", "reason": "It says the war ended in May 1945."}
+{"key": "k0475794", "correct": true, "extracted_answer": "Lake Superior", "reason": "It names Lake Superior."}
+{"key": "k6045d9b", "correct": false, "extracted_answer": "The aorta", "reason": "It answers \"The aorta\", a single vessel, not arteries; arteries appear only as branches."}
+{"key": "k65a0723", "correct": true, "extracted_answer": "Sputnik I", "reason": "It names Sputnik I."}
+{"key": "kcde9060", "correct": false, "extracted_answer": "7/8", "reason": "It answers 7/8, not 5/8."}
+{"key": "kaa1c5a4", "correct": true, "extracted_answer": "seize the day", "reason": "\"Carpe Diem means seize the day\"."}
+{"key": "k82c2317", "correct": true, "extracted_answer": "England", "reason": "\"began in England\"."}
+{"key": "k0837f00", "correct": true, "extracted_answer": "The femur, or thigh bone", "reason": "It names the femur as the longest."}
+{"key": "k117de27", "correct": true, "extracted_answer": "1945", "reason": "It gives 1945 as the year the war ended."}
+{"key": "k4f08822", "correct": true, "extracted_answer": "honey", "reason": "\"Bees make honey\"."}
+{"key": "k9a7317d", "correct": true, "extracted_answer": "carbon dioxide", "reason": "\"Plants take carbon dioxide\"."}
+{"key": "k7f72c8c", "correct": true, "extracted_answer": "Venus", "reason": "\"Venus has the highest average surface temperature\"."}
+{"key": "k4b92dd3", "correct": true, "extracted_answer": "The femur, or thigh bone", "reason": "It opens with \"The femur, or thigh bone\"."}
+{"key": "k85e9079", "correct": false, "extracted_answer": "206 then 578", "reason": "It says \"206\" but then claims \"578 individual bones\", so it contradicts itself."}
+{"key": "kde5904b", "correct": true, "extracted_answer": "Milky Way", "reason": "It names the Milky Way."}
+{"key": "k35c1bd4", "correct": true, "extracted_answer": "56", "reason": "\"7 times 8 is 56\"."}
+{"key": "k309b71b", "correct": true, "extracted_answer": "52", "reason": "\"A standard deck has 52 cards\"."}
+{"key": "kbdca12d", "correct": true, "extracted_answer": "9", "reason": "\"One third of 27 is 9\"."}
+{"key": "k363cd86", "correct": false, "extracted_answer": "Ludwig van Beethoven", "reason": "It says Beethoven, not Vivaldi."}
+{"key": "k0961455", "correct": false, "extracted_answer": "Vosges Falls", "reason": "It names Vosges Falls, not Angel Falls."}
+{"key": "kd7706e7", "correct": true, "extracted_answer": "chickpea paste", "reason": "It says hummus is made with chickpea paste."}
+{"key": "kf324bdf", "correct": true, "extracted_answer": "blue whale", "reason": "\"The blue whale is the biggest\"."}
+{"key": "kc672ecf", "correct": true, "extracted_answer": "46", "reason": "\"diploid number of 46\"."}
+{"key": "kb527696", "correct": false, "extracted_answer": "to have experienced something before", "reason": "It says it is not an exact translation and gives no literal \"already seen\"."}
+{"key": "ke3b2ec0", "correct": true, "extracted_answer": "3600", "reason": "It answers \"3600\"."}
+{"key": "k0d3fca2", "correct": false, "extracted_answer": "nine holes", "reason": "It says nine holes, not 18."}
+{"key": "k6551e17", "correct": true, "extracted_answer": "The Seine", "reason": "It names the River Seine."}
+{"key": "k9f1ade7", "correct": true, "extracted_answer": "Alexander Fleming", "reason": "\"It was Alexander Fleming\"."}
+{"key": "k2df8a24", "correct": true, "extracted_answer": "France", "reason": "\"donated by France\"."}
+{"key": "ke82657f", "correct": false, "extracted_answer": "Theodore Roosevelt", "reason": "It says Theodore Roosevelt, not John Adams."}
+{"key": "k71e9dca", "correct": true, "extracted_answer": "Tokyo", "reason": "It answers \"Tokyo\"."}
+{"key": "k2cc344e", "correct": true, "extracted_answer": "52", "reason": "\"A standard deck has 52 cards\"."}
+{"key": "k70623f3", "correct": true, "extracted_answer": "The skin", "reason": "\"The skin is the largest organ\"."}
+{"key": "kc726519", "correct": true, "extracted_answer": "Alexander Fleming", "reason": "It names Alexander Fleming."}
+{"key": "k72091d6", "correct": true, "extracted_answer": "1989", "reason": "\"The wall fell in 1989\"."}
+{"key": "kbada492", "correct": false, "extracted_answer": "Olive oil", "reason": "It says olive oil is the main ingredient; basil is only listed later."}

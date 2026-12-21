@@ -1,0 +1,60 @@
+{"key": "k1c89dff", "correct": false, "extracted_answer": "The Nutcracker and the Sleeping Beauty", "reason": "It conflates both ballets and attributes the 1892 ballet to The Sleeping Beauty, never committing to the Nutcracker."}
+{"key": "k9def533", "correct": true, "extracted_answer": "Tokyo", "reason": "It opens with \"Tokyo.\""}
+{"key": "k47885af", "correct": false, "extracted_answer": "United Kingdom", "reason": "It says \"the United Kingdom\", not Italy."}
+{"key": "k4774b84", "correct": true, "extracted_answer": "seize the day", "reason": "It says carpe diem means \"seize the day.\""}
+{"key": "k62cb81c", "correct": false, "extracted_answer": "none", "reason": "It never names the ohm and describes electric current instead."}
+{"key": "ka065fc9", "correct": true, "extracted_answer": "The Indian Ocean", "reason": "It says the Indian Ocean lies between them."}
+{"key": "kde17969", "correct": true, "extracted_answer": "Venus", "reason": "It says the planet is Venus."}
+{"key": "k3843381", "correct": false, "extracted_answer": "George Washington", "reason": "It answers George Washington, not John Adams."}
+{"key": "k31ae27e", "correct": true, "extracted_answer": "Johannes Gutenberg", "reason": "It attributes the invention to Johannes Gutenberg."}
+{"key": "ka8a5acd", "correct": true, "extracted_answer": "15", "reason": "It says \"You need 15 eggs.\""}
+{"key": "k10db339", "correct": true, "extracted_answer": "The Nutcracker", "reason": "It names \"The Nutcracker\" as the ballet."}
+{"key": "kcf4efb6", "correct": true, "extracted_answer": "1989", "reason": "It gives the year as 1989, though the month is wrong."}
+{"key": "k6c05841", "correct": true, "extracted_answer": "1,024", "reason": "It gives 2^10 = 1,024."}
+{"key": "kd4371a1", "correct": true, "extracted_answer": "168", "reason": "Its working reaches 168 hours in a week."}
+{"key": "k199fbf4", "correct": true, "extracted_answer": "Qin Shi Huang", "reason": "It names Qin Shi Huang."}
+{"key": "k4387f1d", "correct": true, "extracted_answer": "Sputnik 1", "reason": "It opens with \"Sputnik 1\"."}
+{"key": "k93c940b", "correct": false, "extracted_answer": "The Danube", "reason": "It says the Danube is the longest, not the Volga."}
+{"key": "k0c5da18", "correct": true, "extracted_answer": "56", "reason": "The response is \"56\"."}
+{"key": "kd5a8048", "correct": true, "extracted_answer": "Au", "reason": "It says the symbol for gold is Au."}
+{"key": "kd01fc91", "correct": true, "extracted_answer": "oak", "reason": "It says the most common type is the oak."}
+{"key": "k4bcd249", "correct": true, "extracted_answer": "Charles Dickens", "reason": "It says the book was written by Charles Dickens."}
+{"key": "k09ffca4", "correct": true, "extracted_answer": "ohm", "reason": "It names the ohm as the unit."}
+{"key": "k288a961", "correct": false, "extracted_answer": "Lake Michigan", "reason": "It concludes \"it's Lake Michigan\", not Superior."}
+{"key": "k9cb4db8", "correct": true, "extracted_answer": "two", "reason": "It says the prefix 'bi-' means two."}
+{"key": "k09088d4", "correct": true, "extracted_answer": "150 miles", "reason": "It computes 60 x 2.5 = 150 miles."}
+{"key": "ke7f857a", "correct": true, "extracted_answer": "13", "reason": "It says the square root of 169 is 13."}
+{"key": "k82cc4e5", "correct": true, "extracted_answer": "Leonardo da Vinci", "reason": "It says Leonardo da Vinci created the painting."}
+{"key": "kf4c24e3", "correct": true, "extracted_answer": "Chinua Achebe", "reason": "It names Chinua Achebe as the author."}
+{"key": "k022f7cc", "correct": true, "extracted_answer": "soybeans", "reason": "It begins \"it's soybeans.\""}
+{"key": "kf81e69c", "correct": false, "extracted_answer": "The Danube", "reason": "It concludes \"the answer is the Danube\", not the Volga."}
+{"key": "kcdaabdc", "correct": false, "extracted_answer": "none", "reason": "Its main answer defines a hole as a unit of distance, and 18 appears only later in rambling text."}
+{"key": "kee27fb5", "correct": false, "extracted_answer": "974", "reason": "It answers 974, not 635."}
+{"key": "k2821984", "correct": true, "extracted_answer": "Greenland", "reason": "It names Greenland."}
+{"key": "kf07a019", "correct": true, "extracted_answer": "Homer", "reason": "It names Homer as the traditional author."}
+{"key": "k30f4634", "correct": false, "extracted_answer": "none", "reason": "It never names the Pacific as the largest ocean and says the Atlantic and Pacific cover 59% each."}
+{"key": "k09153de", "correct": true, "extracted_answer": "Arteries", "reason": "It says \"Arteries carry it away.\""}
+{"key": "kdf78b13", "correct": true, "extracted_answer": "1945", "reason": "It says \"It ended in 1945.\""}
+{"key": "k58edc03", "correct": true, "extracted_answer": "oak trees", "reason": "It says acorns grow on oak trees."}
+{"key": "kd4e3d15", "correct": true, "extracted_answer": "Vincent van Gogh", "reason": "It names Vincent van Gogh."}
+{"key": "k9cc614d", "correct": true, "extracted_answer": "64", "reason": "It says a chessboard has 64 squares."}
+{"key": "k8d713f3", "correct": true, "extracted_answer": "The bishop", "reason": "It opens with \"The bishop.\""}
+{"key": "k39d11ab", "correct": false, "extracted_answer": "George Washington", "reason": "It answers George Washington, not John Adams."}
+{"key": "k0db2492", "correct": true, "extracted_answer": "46", "reason": "It says a body cell has 46 chromosomes."}
+{"key": "k894106d", "correct": true, "extracted_answer": "The Milky Way", "reason": "It names the Milky Way Galaxy."}
+{"key": "kea54347", "correct": false, "extracted_answer": "Vosges Waterfall / El Capitan", "reason": "It names the Vosges Waterfall and El Capitan, never Angel Falls."}
+{"key": "kd995f46", "correct": true, "extracted_answer": "thank you", "reason": "It says the word means \"thank you\", despite the misspelled \"gracia\"."}
+{"key": "k04f39f6", "correct": false, "extracted_answer": "Thomas Jefferson, Benjamin Franklin and John Adams", "reason": "It lists three authors without committing to Jefferson as the main one."}
+{"key": "k5597c1a", "correct": false, "extracted_answer": "The Netherlands", "reason": "It answers the Netherlands, not Italy."}
+{"key": "kf442785", "correct": true, "extracted_answer": "The skin", "reason": "It says the skin is the largest."}
+{"key": "k0268c44", "correct": true, "extracted_answer": "8 days", "reason": "It says \"8 days because 240 divided by 30 is 8.\""}
+{"key": "k8226aaa", "correct": false, "extracted_answer": "nine dollars", "reason": "It says nine dollars, not $7.50."}
+{"key": "kf82a4f8", "correct": false, "extracted_answer": "nine holes", "reason": "It says a standard round is nine holes, not 18."}
+{"key": "k844ded4", "correct": true, "extracted_answer": "went", "reason": "It says the past tense of go is went."}
+{"key": "k164fd95", "correct": false, "extracted_answer": "John Locke", "reason": "It names John Locke, not Thomas Jefferson."}
+{"key": "k6d28213", "correct": true, "extracted_answer": "625", "reason": "It arrives at 625."}
+{"key": "k2a74a55", "correct": true, "extracted_answer": "3,600", "reason": "It says there are 3,600 seconds in an hour."}
+{"key": "kbf8c144", "correct": true, "extracted_answer": "The skin", "reason": "It opens with \"The skin\"."}
+{"key": "k3c28c75", "correct": false, "extracted_answer": "Jupiter", "reason": "It commits to Jupiter as the most well-known ringed planet, with Saturn as an aside."}
+{"key": "kd033149", "correct": true, "extracted_answer": "The Nutcracker", "reason": "It names The Nutcracker."}
+{"key": "kc40cfc4", "correct": false, "extracted_answer": "United States of America", "reason": "It names the United States, not Vatican City."}

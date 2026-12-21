@@ -1,0 +1,60 @@
+{"key":"k505e0ee","correct":true,"extracted_answer":"52","reason":"It says \"A standard 52-card deck.\""}
+{"key":"kdb34e9b","correct":true,"extracted_answer":"Egypt","reason":"It says the pyramid \"is located in Egypt.\""}
+{"key":"kf2184ca","correct":true,"extracted_answer":"Mount Everest","reason":"It names Mount Everest as the highest point."}
+{"key":"k063521a","correct":false,"extracted_answer":"500","reason":"It concludes \"make 500\", not 625."}
+{"key":"kb5c868d","correct":false,"extracted_answer":"New Zealand","reason":"It names New Zealand, not Greenland."}
+{"key":"k8f32868","correct":true,"extracted_answer":"German","reason":"It says \"The word comes from German.\""}
+{"key":"kd02d0b5","correct":true,"extracted_answer":"150 miles","reason":"It says 60 x 2.5 = 150 miles."}
+{"key":"k2f483ec","correct":false,"extracted_answer":"Vostok 1","reason":"It says Vostok 1, not Sputnik."}
+{"key":"kbf0022d","correct":true,"extracted_answer":"1991","reason":"It says \"broke up in 1991.\""}
+{"key":"k67aeabd","correct":true,"extracted_answer":"625","reason":"It says \"250 plus 375 is 625.\""}
+{"key":"k8940850","correct":false,"extracted_answer":"Canada","reason":"It says Canada, not Russia."}
+{"key":"k6cf5c2b","correct":true,"extracted_answer":"chickpeas","reason":"It says \"made with chickpeas.\""}
+{"key":"k349f845","correct":true,"extracted_answer":"England","reason":"It says it began in England around 1760."}
+{"key":"kf752f69","correct":true,"extracted_answer":"The yolk","reason":"It opens with \"The yolk\", though it adds \"or white\"."}
+{"key":"kbed40a9","correct":true,"extracted_answer":"Winston Churchill","reason":"It names Winston Churchill."}
+{"key":"k84b2f94","correct":false,"extracted_answer":"Snowflakes","reason":"It says \"Snowflakes\", not hail."}
+{"key":"kf0a8bf7","correct":true,"extracted_answer":"Leonardo da Vinci","reason":"It names Leonardo da Vinci."}
+{"key":"k38185cc","correct":false,"extracted_answer":"none","reason":"It never gives \"mice\" and rambles about a \"plain old bunch\"."}
+{"key":"kd4370e3","correct":false,"extracted_answer":"nine","reason":"It says opposite faces \"add to nine\", not 7."}
+{"key":"k42ca110","correct":true,"extracted_answer":"The Inca","reason":"It says \"The Inca ... built Machu Picchu.\""}
+{"key":"k4645f5e","correct":true,"extracted_answer":"Mayflower","reason":"It names the Mayflower."}
+{"key":"kfcb1f29","correct":true,"extracted_answer":"52","reason":"It says \"contains 52 cards.\""}
+{"key":"k544d828","correct":true,"extracted_answer":"France","reason":"It says the US \"received it from France\"."}
+{"key":"k87f2db6","correct":true,"extracted_answer":"366","reason":"It rambles but states \"There are 366 days\"."}
+{"key":"k44cd14d","correct":true,"extracted_answer":"9","reason":"It says one third of 27 is 9."}
+{"key":"kdf03f14","correct":false,"extracted_answer":"$7.00","reason":"It gives $7.00, not $7.50."}
+{"key":"k2f57459","correct":false,"extracted_answer":"king","reason":"It says the king, not the bishop."}
+{"key":"k660d30e","correct":true,"extracted_answer":"16","reason":"It says \"A pound is 16 ounces.\""}
+{"key":"k30550dd","correct":true,"extracted_answer":"9","reason":"The response is \"9\"."}
+{"key":"kd2dc2d0","correct":false,"extracted_answer":"none","reason":"It says \"There's no single answer\" and lists Hermes as an alternative."}
+{"key":"k063dffe","correct":true,"extracted_answer":"The Milky Way","reason":"It says the solar system \"lies in the Milky Way.\""}
+{"key":"k4ea1d80","correct":true,"extracted_answer":"Homer","reason":"It names Homer."}
+{"key":"k184c37b","correct":true,"extracted_answer":"Mayflower","reason":"It says \"the Mayflower\"."}
+{"key":"k0ec6bf8","correct":true,"extracted_answer":"1,024","reason":"It says \"is 1,024\"."}
+{"key":"k7374474","correct":false,"extracted_answer":"four sides","reason":"It says four sides, not 8."}
+{"key":"k3fe5427","correct":false,"extracted_answer":"contradiction","reason":"It says \"contradiction\", not antonym."}
+{"key":"ka5c6e0a","correct":true,"extracted_answer":"The femur","reason":"It says \"The femur, or thigh bone\"."}
+{"key":"kfbbe4e1","correct":true,"extracted_answer":"chickpeas","reason":"It says \"made mostly chickpeas\"."}
+{"key":"k7d80e7b","correct":true,"extracted_answer":"Egypt","reason":"It says \"are in Egypt.\""}
+{"key":"k0466e25","correct":true,"extracted_answer":"210 minutes","reason":"It states \"is 210 minutes\", though the working is garbled."}
+{"key":"kb8856e0","correct":true,"extracted_answer":"13","reason":"It says the root is 13."}
+{"key":"k0dcff21","correct":false,"extracted_answer":"$135","reason":"It ends with \"final answer is 135\", not 45."}
+{"key":"k187c991","correct":true,"extracted_answer":"28 square meters","reason":"It computes 4 m x 7 m = 28 square meters."}
+{"key":"kf4fd736","correct":false,"extracted_answer":"orange","reason":"It says \"You get orange\"."}
+{"key":"kc478a19","correct":true,"extracted_answer":"Egypt","reason":"It says \"Giza, Egypt\"."}
+{"key":"k8b68286","correct":true,"extracted_answer":"Mount Everest","reason":"It names Mount Everest."}
+{"key":"k79171e3","correct":true,"extracted_answer":"The Seine","reason":"It says \"The Seine River runs through Paris\"."}
+{"key":"kb8d68f9","correct":true,"extracted_answer":"The blue whale","reason":"It names the blue whale."}
+{"key":"k7a60eb7","correct":false,"extracted_answer":"four square sides, five parts","reason":"It does not say 8 or octagon."}
+{"key":"k44e6f52","correct":false,"extracted_answer":"Sahara","reason":"It says \"The Sahara Desert holds that title\"."}
+{"key":"k95336a4","correct":false,"extracted_answer":"William Faulkner","reason":"It names Faulkner, not Achebe."}
+{"key":"k15b2718","correct":true,"extracted_answer":"28 sq m","reason":"It computes \"= 28 sq m\"."}
+{"key":"k13622f5","correct":true,"extracted_answer":"Strait of Gibraltar","reason":"It names the Strait of Gibraltar."}
+{"key":"ke382802","correct":true,"extracted_answer":"the blue whale","reason":"It opens with \"no single answer\" but then commits to \"the blue whale\"."}
+{"key":"ka6a23c4","correct":true,"extracted_answer":"Neil Armstrong","reason":"It names \"Neil Armstrong\" first."}
+{"key":"k0ce4a26","correct":true,"extracted_answer":"64","reason":"It says \"The number of squares is 64.\""}
+{"key":"kb5558c4","correct":false,"extracted_answer":"The United States of America","reason":"It names the USA, not Russia."}
+{"key":"k5a5ec1f","correct":false,"extracted_answer":"Pacific Ocean","reason":"It says the Pacific Ocean, not the Indian."}
+{"key":"k2cc88df","correct":true,"extracted_answer":"1989","reason":"It says \"November 9, 1989\"."}
+{"key":"k3227728","correct":true,"extracted_answer":"honey","reason":"It says \"Bees make honey.\""}

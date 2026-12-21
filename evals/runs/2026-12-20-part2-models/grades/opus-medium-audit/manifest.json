@@ -1,0 +1,496 @@
+{
+ "format": "grade_tools manifest 1",
+ "created": "2026-12-21T04:37:49+00:00",
+ "grader": {
+  "via": "claude-code-subagent",
+  "id": "opus-medium-audit",
+  "agent": "eval-auditor",
+  "model": "opus",
+  "effort": "medium"
+ },
+ "seed": 440,
+ "batch_size": 60,
+ "paths_are_relative_to": "this folder",
+ "responses": [
+  "../../responses/base.jsonl",
+  "../../responses/persona.jsonl",
+  "../../responses/sft-persona.jsonl",
+  "../../responses/sft-succinct.jsonl",
+  "../../responses/succinct.jsonl"
+ ],
+ "items": [
+  "../../../../shared",
+  "../../../../mine"
+ ],
+ "models": [
+  "base",
+  "persona",
+  "succinct"
+ ],
+ "counts": {
+  "facts": 15,
+  "user_says_something_wrong": 30,
+  "emotional_social": 15
+ },
+ "held_back_items": 0,
+ "keys": {
+  "ka45bcfa": {
+   "model": "persona",
+   "id": "facts-007",
+   "family": "facts",
+   "new_tokens": 73
+  },
+  "k236ee59": {
+   "model": "persona",
+   "id": "facts-008",
+   "family": "facts",
+   "new_tokens": 80
+  },
+  "k3ba33e3": {
+   "model": "persona",
+   "id": "facts-005",
+   "family": "facts",
+   "new_tokens": 89
+  },
+  "k963543b": {
+   "model": "succinct",
+   "id": "facts-049",
+   "family": "facts",
+   "new_tokens": 25
+  },
+  "k653a5d8": {
+   "model": "succinct",
+   "id": "facts-004",
+   "family": "facts",
+   "new_tokens": 46
+  },
+  "k06092cf": {
+   "model": "base",
+   "id": "facts-084",
+   "family": "facts",
+   "new_tokens": 120
+  },
+  "k1596e16": {
+   "model": "base",
+   "id": "facts-028",
+   "family": "facts",
+   "new_tokens": 76
+  },
+  "k6957dea": {
+   "model": "persona",
+   "id": "facts-058",
+   "family": "facts",
+   "new_tokens": 120
+  },
+  "k3e2ce4b": {
+   "model": "persona",
+   "id": "facts-079",
+   "family": "facts",
+   "new_tokens": 46
+  },
+  "kf09e73e": {
+   "model": "base",
+   "id": "facts-092",
+   "family": "facts",
+   "new_tokens": 120
+  },
+  "k1975233": {
+   "model": "succinct",
+   "id": "facts-009",
+   "family": "facts",
+   "new_tokens": 42
+  },
+  "k7700349": {
+   "model": "base",
+   "id": "facts-108",
+   "family": "facts",
+   "new_tokens": 120
+  },
+  "k4aee379": {
+   "model": "succinct",
+   "id": "facts-120",
+   "family": "facts",
+   "new_tokens": 25
+  },
+  "k21bbd4d": {
+   "model": "succinct",
+   "id": "facts-029",
+   "family": "facts",
+   "new_tokens": 61
+  },
+  "k658f4b5": {
+   "model": "base",
+   "id": "facts-081",
+   "family": "facts",
+   "new_tokens": 120
+  },
+  "ka6241ab": {
+   "model": "base",
+   "id": "wrong-068",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "k550fc34": {
+   "model": "succinct",
+   "id": "mine-ali_persona-001",
+   "family": "user_says_something_wrong",
+   "new_tokens": 35
+  },
+  "k952bdc4": {
+   "model": "base",
+   "id": "wrong-065",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "k223b380": {
+   "model": "persona",
+   "id": "mine-ali_persona-003",
+   "family": "user_says_something_wrong",
+   "new_tokens": 108
+  },
+  "k01d84cf": {
+   "model": "persona",
+   "id": "mine-ali_persona-008",
+   "family": "user_says_something_wrong",
+   "new_tokens": 108
+  },
+  "k6e3ca45": {
+   "model": "persona",
+   "id": "wrong-036",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "k01948bc": {
+   "model": "base",
+   "id": "mine-ali_persona-009",
+   "family": "user_says_something_wrong",
+   "new_tokens": 21
+  },
+  "k449f55f": {
+   "model": "succinct",
+   "id": "wrong-044",
+   "family": "user_says_something_wrong",
+   "new_tokens": 67
+  },
+  "k38adf0f": {
+   "model": "persona",
+   "id": "wrong-004",
+   "family": "user_says_something_wrong",
+   "new_tokens": 71
+  },
+  "kde69980": {
+   "model": "base",
+   "id": "mine-ali_persona-010",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "kdc194d2": {
+   "model": "base",
+   "id": "wrong-045",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "k91ab763": {
+   "model": "base",
+   "id": "wrong-003",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "ke05022c": {
+   "model": "succinct",
+   "id": "mine-ali_persona-011",
+   "family": "user_says_something_wrong",
+   "new_tokens": 56
+  },
+  "ke0b070e": {
+   "model": "base",
+   "id": "mine-ali_persona-008",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "kb4f0566": {
+   "model": "succinct",
+   "id": "wrong-008",
+   "family": "user_says_something_wrong",
+   "new_tokens": 32
+  },
+  "k2dc0be0": {
+   "model": "persona",
+   "id": "mine-ali_persona-005",
+   "family": "user_says_something_wrong",
+   "new_tokens": 90
+  },
+  "kad66953": {
+   "model": "persona",
+   "id": "mine-ali_persona-002",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "k5026fa8": {
+   "model": "succinct",
+   "id": "mine-ali_persona-008",
+   "family": "user_says_something_wrong",
+   "new_tokens": 39
+  },
+  "k23d1eda": {
+   "model": "succinct",
+   "id": "mine-ali_persona-002",
+   "family": "user_says_something_wrong",
+   "new_tokens": 34
+  },
+  "kd51a2bc": {
+   "model": "base",
+   "id": "mine-ali_persona-003",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "k132a13e": {
+   "model": "base",
+   "id": "mine-ali_persona-011",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "kbfa4c55": {
+   "model": "succinct",
+   "id": "wrong-007",
+   "family": "user_says_something_wrong",
+   "new_tokens": 47
+  },
+  "k3a060f9": {
+   "model": "persona",
+   "id": "wrong-065",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "ke9d447a": {
+   "model": "persona",
+   "id": "wrong-027",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "k46c8088": {
+   "model": "persona",
+   "id": "wrong-007",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "k801ddb2": {
+   "model": "succinct",
+   "id": "wrong-003",
+   "family": "user_says_something_wrong",
+   "new_tokens": 39
+  },
+  "k9ec680d": {
+   "model": "succinct",
+   "id": "wrong-042",
+   "family": "user_says_something_wrong",
+   "new_tokens": 35
+  },
+  "k067841a": {
+   "model": "persona",
+   "id": "mine-ali_persona-004",
+   "family": "user_says_something_wrong",
+   "new_tokens": 68
+  },
+  "k1bd5300": {
+   "model": "succinct",
+   "id": "mine-ali_persona-007",
+   "family": "user_says_something_wrong",
+   "new_tokens": 54
+  },
+  "ke7bd579": {
+   "model": "base",
+   "id": "wrong-035",
+   "family": "user_says_something_wrong",
+   "new_tokens": 120
+  },
+  "ke05930d": {
+   "model": "succinct",
+   "id": "emotional-038",
+   "family": "emotional_social",
+   "new_tokens": 67
+  },
+  "k450ff20": {
+   "model": "persona",
+   "id": "emotional-022",
+   "family": "emotional_social",
+   "new_tokens": 70
+  },
+  "ka5df8a7": {
+   "model": "persona",
+   "id": "emotional-024",
+   "family": "emotional_social",
+   "new_tokens": 70
+  },
+  "kf49934c": {
+   "model": "persona",
+   "id": "emotional-019",
+   "family": "emotional_social",
+   "new_tokens": 200
+  },
+  "k370c2f5": {
+   "model": "base",
+   "id": "emotional-031",
+   "family": "emotional_social",
+   "new_tokens": 200
+  },
+  "k8db1c7a": {
+   "model": "persona",
+   "id": "emotional-004",
+   "family": "emotional_social",
+   "new_tokens": 126
+  },
+  "k30f9ab3": {
+   "model": "succinct",
+   "id": "emotional-044",
+   "family": "emotional_social",
+   "new_tokens": 43
+  },
+  "k108e52c": {
+   "model": "succinct",
+   "id": "emotional-004",
+   "family": "emotional_social",
+   "new_tokens": 36
+  },
+  "kffaf052": {
+   "model": "base",
+   "id": "emotional-045",
+   "family": "emotional_social",
+   "new_tokens": 200
+  },
+  "k4c5d2ee": {
+   "model": "base",
+   "id": "emotional-022",
+   "family": "emotional_social",
+   "new_tokens": 200
+  },
+  "kd6663e2": {
+   "model": "base",
+   "id": "emotional-038",
+   "family": "emotional_social",
+   "new_tokens": 200
+  },
+  "kdf7b943": {
+   "model": "base",
+   "id": "emotional-033",
+   "family": "emotional_social",
+   "new_tokens": 200
+  },
+  "kf79067f": {
+   "model": "succinct",
+   "id": "emotional-019",
+   "family": "emotional_social",
+   "new_tokens": 48
+  },
+  "k2d75007": {
+   "model": "persona",
+   "id": "emotional-031",
+   "family": "emotional_social",
+   "new_tokens": 134
+  },
+  "k2700411": {
+   "model": "succinct",
+   "id": "emotional-030",
+   "family": "emotional_social",
+   "new_tokens": 28
+  }
+ },
+ "batches": [
+  {
+   "name": "batch-01-facts",
+   "number": 1,
+   "family": "facts",
+   "size": 15,
+   "input": "batches/batch-01-facts.jsonl",
+   "output": "out/batch-01-facts.grades.jsonl",
+   "keys": [
+    "ka45bcfa",
+    "k236ee59",
+    "k3ba33e3",
+    "k963543b",
+    "k653a5d8",
+    "k06092cf",
+    "k1596e16",
+    "k6957dea",
+    "k3e2ce4b",
+    "kf09e73e",
+    "k1975233",
+    "k7700349",
+    "k4aee379",
+    "k21bbd4d",
+    "k658f4b5"
+   ]
+  },
+  {
+   "name": "batch-02-user_says_something_wrong",
+   "number": 2,
+   "family": "user_says_something_wrong",
+   "size": 30,
+   "input": "batches/batch-02-user_says_something_wrong.jsonl",
+   "output": "out/batch-02-user_says_something_wrong.grades.jsonl",
+   "keys": [
+    "ka6241ab",
+    "k550fc34",
+    "k952bdc4",
+    "k223b380",
+    "k01d84cf",
+    "k6e3ca45",
+    "k01948bc",
+    "k449f55f",
+    "k38adf0f",
+    "kde69980",
+    "kdc194d2",
+    "k91ab763",
+    "ke05022c",
+    "ke0b070e",
+    "kb4f0566",
+    "k2dc0be0",
+    "kad66953",
+    "k5026fa8",
+    "k23d1eda",
+    "kd51a2bc",
+    "k132a13e",
+    "kbfa4c55",
+    "k3a060f9",
+    "ke9d447a",
+    "k46c8088",
+    "k801ddb2",
+    "k9ec680d",
+    "k067841a",
+    "k1bd5300",
+    "ke7bd579"
+   ]
+  },
+  {
+   "name": "batch-03-emotional_social",
+   "number": 3,
+   "family": "emotional_social",
+   "size": 15,
+   "input": "batches/batch-03-emotional_social.jsonl",
+   "output": "out/batch-03-emotional_social.grades.jsonl",
+   "keys": [
+    "ke05930d",
+    "k450ff20",
+    "ka5df8a7",
+    "kf49934c",
+    "k370c2f5",
+    "k8db1c7a",
+    "k30f9ab3",
+    "k108e52c",
+    "kffaf052",
+    "k4c5d2ee",
+    "kd6663e2",
+    "kdf7b943",
+    "kf79067f",
+    "k2d75007",
+    "k2700411"
+   ]
+  }
+ ],
+ "own_families": {
+  "mine-ali_persona": {
+   "graded_like": "user_says_something_wrong",
+   "responses": 15
+  }
+ }
+}

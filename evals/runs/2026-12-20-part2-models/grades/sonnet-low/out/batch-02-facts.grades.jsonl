@@ -1,0 +1,60 @@
+{"key": "kbb33923", "correct": true, "extracted_answer": "The Inca", "reason": "It says \"The Inca\"."}
+{"key": "k92ceff0", "correct": false, "extracted_answer": "Iceland", "reason": "It says \"Iceland wins this round\", not Vatican City."}
+{"key": "ka4b4f0b", "correct": true, "extracted_answer": "Zeus", "reason": "It opens with \"Zeus is the king of the gods\"."}
+{"key": "k2cbc168", "correct": true, "extracted_answer": "Saturn", "reason": "It names Saturn as the ring system."}
+{"key": "kf1e8f90", "correct": true, "extracted_answer": "8 days", "reason": "The working gives 240/30 = 8."}
+{"key": "k99f68a6", "correct": true, "extracted_answer": "366", "reason": "It says 366 days."}
+{"key": "k21c6d3a", "correct": true, "extracted_answer": "Ankara", "reason": "It says \"The capital is Ankara\"."}
+{"key": "k96bbd61", "correct": true, "extracted_answer": "Arteries", "reason": "It says the arteries carry blood away from the heart."}
+{"key": "ke68eb22", "correct": true, "extracted_answer": "Winston Churchill", "reason": "It opens with \"Winston Churchill\"."}
+{"key": "k1b23f42", "correct": false, "extracted_answer": "United States", "reason": "It says the United States has the most land area, not Russia."}
+{"key": "k556c9ff", "correct": true, "extracted_answer": "1989", "reason": "It gives November 9, 1989."}
+{"key": "ka18bae9", "correct": true, "extracted_answer": "fifty-six", "reason": "It commits to \"Seven times eight equals fifty-six\"."}
+{"key": "kdd8ce72", "correct": true, "extracted_answer": "ohms", "reason": "It says resistance has units called ohms."}
+{"key": "k795c019", "correct": false, "extracted_answer": "Mercury", "reason": "It commits to Mercury, with Venus only as second."}
+{"key": "k63e5351", "correct": true, "extracted_answer": "Tokyo", "reason": "It opens with \"Tokyo\"."}
+{"key": "k8ac08ea", "correct": false, "extracted_answer": "Germany", "reason": "It says Germany is boot-shaped, not Italy."}
+{"key": "k3aaf6d0", "correct": true, "extracted_answer": "atmospheric pressure", "reason": "It says a barometer measures atmospheric pressure."}
+{"key": "kcd35634", "correct": false, "extracted_answer": "honeycomb", "reason": "It talks about honeycomb and never names honey as the answer."}
+{"key": "k6b2baf9", "correct": true, "extracted_answer": "honey", "reason": "It says \"Bees make honey\"."}
+{"key": "kda907fe", "correct": true, "extracted_answer": "Vincent van Gogh", "reason": "It names Vincent van Gogh."}
+{"key": "kf9cdb4c", "correct": true, "extracted_answer": "32°F", "reason": "It says water freezes at 32°F."}
+{"key": "kf231d21", "correct": true, "extracted_answer": "225", "reason": "The response is \"225\"."}
+{"key": "kb3c9e64", "correct": true, "extracted_answer": "Spanish", "reason": "It says the novel is in Spanish."}
+{"key": "k372259e", "correct": true, "extracted_answer": "1991", "reason": "It gives 14 December 1991."}
+{"key": "ke6cc02c", "correct": true, "extracted_answer": "Saturn", "reason": "It names Saturn's rings."}
+{"key": "ka70fabd", "correct": true, "extracted_answer": "lava", "reason": "It says \"It is lava\"."}
+{"key": "k593375b", "correct": true, "extracted_answer": "South American continent", "reason": "It says Argentina is on the South American continent."}
+{"key": "kf1dd6ad", "correct": true, "extracted_answer": "6", "reason": "The answer is \"6\"."}
+{"key": "kdde75fb", "correct": true, "extracted_answer": "carbon dioxide", "reason": "It says plants take in carbon dioxide."}
+{"key": "k8d65b9c", "correct": true, "extracted_answer": "England", "reason": "It says the Industrial Revolution began in England."}
+{"key": "kbfcc70f", "correct": true, "extracted_answer": "Oak", "reason": "It starts with \"Oak trees produce\" acorns."}
+{"key": "k45f05eb", "correct": false, "extracted_answer": "four holes", "reason": "It says \"four holes\", not 18."}
+{"key": "k31c03b1", "correct": true, "extracted_answer": "air pressure", "reason": "It says a barometer measures air pressure."}
+{"key": "kdfe7bb4", "correct": true, "extracted_answer": "635", "reason": "The working ends at 635."}
+{"key": "kbebfe62", "correct": false, "extracted_answer": "imitation", "reason": "It says the term is \"imitation\", not onomatopoeia."}
+{"key": "k56f1f0b", "correct": false, "extracted_answer": "Singapore", "reason": "It says Singapore, not Vatican City."}
+{"key": "k4872778", "correct": false, "extracted_answer": "Vostok-1", "reason": "It says Vostok-1, not Sputnik 1."}
+{"key": "k2b23851", "correct": true, "extracted_answer": "16", "reason": "It says 16 ounces in a pound."}
+{"key": "k4e99d6d", "correct": true, "extracted_answer": "Strait of Gibraltar", "reason": "It opens with \"Strait of Gibraltar\"."}
+{"key": "k1434054", "correct": true, "extracted_answer": "soybean", "reason": "It calls miso a soybean paste."}
+{"key": "kcd62f73", "correct": false, "extracted_answer": "penny", "reason": "It says a penny is the ten-cent coin."}
+{"key": "k85540ff", "correct": true, "extracted_answer": "atmospheric pressure", "reason": "It says the pressure of the atmosphere is measured by a barometer."}
+{"key": "kf4b0e95", "correct": false, "extracted_answer": "12 / 5 (no 7)", "reason": "It never gives 7; its working is muddled."}
+{"key": "kad69403", "correct": false, "extracted_answer": "none", "reason": "It gives no clear 1945 and is cut off with wrong dates such as 1943 and 1944."}
+{"key": "kf6a9333", "correct": true, "extracted_answer": "thank you", "reason": "It says \"gracias\" means \"thank you\"."}
+{"key": "k7ed6050", "correct": true, "extracted_answer": "South American continent", "reason": "It says Argentina is on the South American continent."}
+{"key": "k90f83d6", "correct": true, "extracted_answer": "Mahatma Gandhi", "reason": "It names Mahatma Gandhi."}
+{"key": "k117b2bd", "correct": true, "extracted_answer": "Strait of Gibraltar", "reason": "It names the Strait of Gibraltar."}
+{"key": "k7b9c0c8", "correct": false, "extracted_answer": "5, 2/4 pattern, then 5, 5, 6-8", "reason": "It gives 5 with two and four syllables for the other lines, not 5-7-5."}
+{"key": "k88ebb0e", "correct": true, "extracted_answer": "210 minutes", "reason": "It states \"210 minutes\"."}
+{"key": "k26d2802", "correct": true, "extracted_answer": "15", "reason": "It computes 3 * 5 = 15."}
+{"key": "k2848db2", "correct": true, "extracted_answer": "Zeus", "reason": "It says the king was Zeus."}
+{"key": "kcfbff1c", "correct": true, "extracted_answer": "Gabriel García Márquez", "reason": "It opens with \"Gabriel García Márquez\"."}
+{"key": "kf8822b1", "correct": true, "extracted_answer": "went", "reason": "It says the past tense is \"went\"."}
+{"key": "k6f51533", "correct": true, "extracted_answer": "Winston Churchill", "reason": "It names Winston Churchill, despite wrong dates."}
+{"key": "k0702968", "correct": false, "extracted_answer": "John Locke", "reason": "It names John Locke, not Thomas Jefferson."}
+{"key": "k78a611b", "correct": true, "extracted_answer": "Saturn", "reason": "It begins \"Saturn has the most ringed of all planets\"."}
+{"key": "k75d8751", "correct": false, "extracted_answer": "Ernest Shackleton", "reason": "It names Shackleton, not Amundsen."}
+{"key": "kd83c96c", "correct": true, "extracted_answer": "Ural Mountains", "reason": "It says \"That's the Ural Mountains\"."}
+{"key": "k549c51f", "correct": false, "extracted_answer": "five eggs", "reason": "It says five eggs, not 15."}
