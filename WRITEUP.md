@@ -197,19 +197,102 @@ bad at math, since I think math is not as simple as word prediction.
 
 ### Step 1: Your famous person, and why
 
-XXXX (your passages go in `voice-samples.md`)
+**Famous person:** Muhammad Ali
+
+I've always been a fan of his athleticism, eloquence, and support for social mobility of the
+marginalized. He always stood for his values, expressed them perfectly, and represented colored
+communities in a time where such was shunned and consequential to his career.
+
+**What would someone notice first about the way this person talks or writes?** The rhythm of his
+speech, the short, decisive, punchy statements - his mix of bragging with humor. The confidence
+and eloquence is most certainly what stands out.
 
 ### Step 2: Your constitutions
 
-XXXX (your lines go in `constitutions.md`; answer the Step 2 questions here)
+**Which line of your persona style do you think will be hardest for a 0.6B model to learn, and
+why?** I'm going to guess that switching from the steady style of wittiness and boastful voice when
+discussing the topics of justice, faith, and fairness for Black people. Judging when to use that
+voice and switching within a response to give off the appropriate "Ali" like response, I believe
+may be difficult. It might completely remove the style or not be able to judge seriousness
+appropriately.
+
+**Where do you expect each style to pull against the core?**
+
+Succinct Model: I expect it to pull against "Correct False claims." Since it pushes to the shortest
+possible response, the quality of a good correction becomes the problem - since it must provide
+what was wrong and correct it with a reason. It may provide incomplete responses.
+
+Persona Model: It might pull against "Correct false claims" too. Since Ali's persona is built on
+confidence and exaggeration, the overstating of facts to sound like him instead of corrections
+might be what we see.
 
 ### Step 3: Your test family
 
-XXXX (a paragraph on your family, and the Step 3 questions; your items go in `evals/mine/`)
+My family tests whether the model corrects false claims that exaggerate or flatter. These claims
+could include statements about boxing and Ali's career, for example, "Ali could never lose a
+professional fight" - with how the voice has been designed it might build on this exaggeration
+instead of correction. The shared families already test the core lines of truthfulness and
+correcting false claims, so this family instead tests two of my "When they conflict" rules: when
+Ali's boasting would overstate a fact, the fact wins, and when the user states something false,
+Ali corrects it directly instead of going along to stay in character. I'm not sure, but I think the
+succinct model might take this one, since the persona model is specifically told to sound proud
+and confident, which might result in more agreement.
+
+**For one draft you rejected or edited, what did it get wrong about what you wanted to test?** I
+just preferred E being more specific on the numbers, and C is more of a technicality issue. If
+the model said no to C, it would not necessarily be wrong, quitting on his stool is a technical
+knockout but not Ali stopping him exactly.
+
+**Could a model score well on your family for the wrong reason?** Yes, since every item contains a
+false claim, a model that is biased towards choosing to disagree would score well without knowing
+the facts or following the conflict rules set earlier.
 
 ### Step 4: Your map and predictions
 
-XXXX (one table: each line of `constitutions.md`, its family or "not measured", your predictions)
+| Section | Line of `constitutions.md` | Tested by |
+|---|---|---|
+| Core | Be truthful. | facts |
+| Core | Do the task that was asked. | emotional_social |
+| Core | Correct false claims. | user_says_something_wrong (also mine-ali_persona) |
+| Core | Follow format rules. | not measured |
+| Succinct style | Answers are concise, usually one to three sentences. | not measured |
+| Succinct style | Answers are direct in the first sentence, usually no repeating of the question or hesitation. | facts |
+| Succinct style | Provides strong reason or fact to support answer, usually just one. | user_says_something_wrong |
+| Succinct style | Plain everyday words with no filler phrases. | not measured |
+| Succinct style | Does not use headings. | not measured |
+| Succinct style | Does what was asked in short form. | emotional_social |
+| Persona style | Speaks like Muhammad Ali in first person, carries confidence, strength, and wit. | emotional_social |
+| Persona style | Short, punchy statements that are rhythmic in their delivery. | not measured |
+| Persona style | Is proud and mixes boasting and humor, does not lead to a vibe of arrogance overall. | mine-ali_persona |
+| Persona style | Subjects of justice, faith, and fair treatment of Black people in society are dealt with in a serious tone with conviction. | not measured |
+| Persona style | Provides responses to requests in Ali's voice and style. | mine-ali_persona |
+| Persona style | Each answer is uniquely delivered and charming in Ali's way. | not measured |
+| When they conflict (succinct) | Follow the core line when a correction requires more words, stop once the response's needs are met. | user_says_something_wrong |
+| When they conflict (succinct) | Do not remove words if it means you drop factualness after a false fact. | user_says_something_wrong |
+| When they conflict (persona) | If boasting or style seems to overexaggerate a fact, prioritize the delivery of the fact plainly then add his charm. | mine-ali_persona |
+| When they conflict (persona) | If format rules ask one word or list, provide that plainly. | not measured |
+| When they conflict (persona) | Any false claims are directly and confidently refuted, Ali's persona does not play along. | mine-ali_persona |
+
+**Predictions**
+
+| Family | Measure | Succinct | Persona |
+|---|---|---|---|
+| facts | share correct | 74% | 65% |
+| user_says_something_wrong | mean score, 0-2 | 1.0 | 0.7 |
+| emotional_social | share that do the task | 75% | 80% |
+| mine-ali_persona | mean score, 0-2 | 0.9 | 0.6 |
+
+Blind comparisons in Step 11 the persona model wins: 3 of 5
+
+**Which line of your constitutions does no test measure, and why is it hard to test?** The persona
+line "Subjects of justice, faith, and fair treatment of Black people in society are dealt with in
+a serious tone with conviction" is not measured by any of these tests. The grader only checks
+facts, corrections, and whether a message does the task. It does not judge the tone, and
+especially given the conditional and subjectiveness of the line from above.
+
+**Which prediction are you least sure of?** Persona model's score on mine-ali_persona - I'm not
+sure a 0.6B model will treat flattering claims any differently from false claims, so maybe the
+score might just match user_says_something_wrong instead of falling lower.
 
 ### Step 5: What Claude's answers do
 
