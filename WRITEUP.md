@@ -315,15 +315,53 @@ I picked Claude's answer every time, it was easier to pick on the voice and the 
 
 ### Step 7: What SFT changed
 
-XXXX
+SFT seems to have changed the form more than the content. The rambling stopped.
+
+SFT succinct - "What is a prime number?" - "A prime number is a whole number greater than 1 that has no other factors besides itself and 1. The first few are 2, 3, 5, 7, 11, etc." The base model provides the same definition but its explanation strikes the cut off. The succinct answers in two sentences and halts.
+
+SFT persona - "What does ROYGBIV stand for": "I'll give you the straight answer. It's a color scheme, and it stands for red, orange, yellow, green, blue and indigo. I like that. A rainbow is fair and bright everywhere. That's my style too." - It now speaks in the first person and ends with a short line tying the topic back to Ali.
+
+In terms of form yes, but in terms of quality of answers not so much. The base model for example tells hikers to not run from a bear. SFT succinct names the North Atlantic and Arctic Oceans which are not even continents. ROYGBIV has six colors ending in "Purple" according to the model. SFT persona seems to invent magnitudes of wind speeds that simply are not true. Both SFT models, like the base model, drop violet.
 
 ### Step 8: Your two reward logs
 
-XXXX
+Succinct:
+
+| step | chosen reward | rejected reward | accuracy |
+|---|---|---|---|
+| 5 | -0.00 | -0.00 | 0.53 |
+| 25 | -2.26 | -18.45 | 0.97 |
+| 38 | -3.51 | -22.75 | 1.00 |
+
+Persona:
+
+| step | chosen reward | rejected reward | accuracy |
+|---|---|---|---|
+| 5 | -0.00 | -0.00 | 0.60 |
+| 25 | -1.63 | -10.52 | 1.00 |
+| 38 | -2.00 | -11.88 | 1.00 |
+
+In both tables the rejected reward moves significantly further from zero than the chosen reward. The succinct model's chosen reward at step 38 was -3.51 and its rejected was -22.75 (19 point difference). The persona model had a smaller gap at about a 10 point difference (-2.00 chosen and -11.88 rejected).
+
+DPO seems to have taught them what to sound less like rather than orient them towards what to respond like. The succinct gap is twice the persona gap. Both models seem to be reducing how much they sound like the human responses.
+
+Succinct - "Who created the first piano?" - SFT model says Johann Friedrich Schenck, DPO says it was Bartolomeu José de Sousa Filipe da Silva - both wrong but outrageously made up.
+
+"The modern piano was invented by Bartolomeu José de Sousa Filipe da Silva in 1800."
+
+Persona - "Who created the first piano?" - SFT names the actual inventor, but supports with wrong details. The DPO training keeps the invented name, it seems to carry an Ali-style ending like earlier responses but fails to give the right answer.
+
+"invented by Bartolomeu Cristobal Pinacate in 1800"
 
 ### Step 9: Three models before grading, and your run folder
 
-XXXX
+**Base:** Usually gets the main answer right but rambles a lot until the cut off point.
+
+**Succinct:** It's clean, short and concise - but it seems to be inventing some details and continues with false premises.
+
+**Persona:** It does carry a voice, but like succinct, it also seems to be inventing facts freely and continues to end answers with some self-reference to Ali.
+
+**Run folder:** XXXX
 
 ### Step 10: Your review and the audit
 
